@@ -1,0 +1,501 @@
+﻿ID,Order_ID,Order_Date,Products,Category,Quantity,Price,Payment Method,Status,Total
+2,ORD1002,23-Mar-25,Party jollof rice,Food,5,1500,Cash,Completed,7500
+4,ORD1004,29-Jul-26,Fried rice,Food,3,1650,Transfer,Completed,4950
+5,ORD1005,11-Apr-25,Fried rice,Food,1,1650,Card,Completed,1650
+9,ORD1009,26-Jun-25,Ukwa,Food,4,2950,Cash,Cancelled,11800
+10,ORD1010,6-Apr-24,Party jollof rice,Food,5,1500,Card,Cancelled,7500
+13,ORD1013,4-Feb-26,Ukwa,Food,1,2950,Card,Cancelled,2950
+14,ORD1014,28-Apr-24,Yam and egg sauce,Food,5,2950,Card,Completed,14750
+15,ORD1015,16-Dec-26,White rice and stew,Food,3,1900,Transfer,Cancelled,5700
+20,ORD1020,14-May-26,Beans,Food,1,1500,Transfer,Completed,1500
+21,ORD1021,29-Apr-25,Party jollof rice,Food,4,1500,Card,Cancelled,6000
+25,ORD1025,22-Feb-25,White rice and stew,Food,2,1900,Cash,Completed,3800
+28,ORD1028,24-Aug-24,White rice and stew,Food,3,1900,Transfer,Cancelled,5700
+30,ORD1030,23-Jun-26,Moi moi,Food,1,1000,Card,Completed,1000
+34,ORD1034,12-Feb-25,Yamarita,Food,2,1650,Card,Completed,3300
+37,ORD1037,31-Mar-24,White rice and stew,Food,2,1900,Card,Cancelled,3800
+41,ORD1041,26-Apr-25,Party jollof rice,Food,3,1500,Transfer,Completed,4500
+46,ORD1046,4-Nov-24,Beans,Food,1,1500,Card,Completed,1500
+47,ORD1047,10-May-26,Vegetable soup,Food,1,2500,Card,Cancelled,2500
+51,ORD1051,21-Aug-26,Party jollof rice,Food,3,1500,Transfer,Completed,4500
+58,ORD1058,25-Sep-26,Ofada rice,Food,3,2950,Transfer,Cancelled,8850
+61,ORD1061,29-Jan-25,Macaroni,Food,1,1500,Transfer,Cancelled,1500
+62,ORD1062,1-Feb-25,Spaghetti,Food,2,1500,Transfer,Completed,3000
+64,ORD1064,13-May-24,Macaroni,Food,1,1500,Cash,Completed,1500
+67,ORD1067,2-Jun-24,Ofada rice,Food,5,2950,Card,Cancelled,14750
+68,ORD1068,23-Apr-25,Local jollof rice,Food,2,2000,Card,Completed,4000
+69,ORD1069,2-May-24,Local jollof rice,Food,3,2000,Transfer,Cancelled,6000
+72,ORD1072,20-Aug-26,Party jollof rice,Food,2,1500,Card,Completed,3000
+76,ORD1076,5-Apr-25,Party jollof rice,Food,1,1500,Transfer,Cancelled,1500
+78,ORD1078,19-Jul-25,Local jollof rice,Food,3,2000,Transfer,Cancelled,6000
+79,ORD1079,3-Jul-26,Ukwa,Food,4,2950,Transfer,Completed,11800
+84,ORD1084,11-Aug-25,Yam and egg sauce,Food,1,2950,Transfer,Cancelled,2950
+85,ORD1085,4-Apr-24,Jollof rice,Food,4,1650,Cash,Completed,6600
+86,ORD1086,10-Jun-24,Ofada rice,Food,4,2950,Transfer,Cancelled,11800
+94,ORD1094,10-Sep-24,White rice and stew,Food,4,1900,Cash,Cancelled,7600
+95,ORD1095,2-Nov-25,Jollof rice,Food,5,1650,Cash,Completed,8250
+96,ORD1096,17-Mar-24,Fried rice,Food,2,1650,Transfer,Cancelled,3300
+99,ORD1099,20-Jul-26,Macaroni,Food,3,1500,Transfer,Completed,4500
+100,ORD1100,28-Feb-25,Local jollof rice,Food,2,2000,Cash,Completed,4000
+102,ORD1102,12-May-26,Beans,Food,3,1500,Cash,Completed,4500
+104,ORD1104,14-Jun-24,Local jollof rice,Food,3,2000,Transfer,Cancelled,6000
+105,ORD1105,22-Aug-24,Spaghetti,Food,2,1500,Card,Cancelled,3000
+109,ORD1109,18-Dec-25,Spaghetti,Food,3,1500,Transfer,Cancelled,4500
+110,ORD1110,4-Jan-25,Jollof rice,Food,2,1650,Transfer,Completed,3300
+111,ORD1111,22-Dec-26,Party jollof rice,Food,4,1500,Transfer,Completed,6000
+112,ORD1112,14-Nov-24,Meaty rice,Food,3,2000,Card,Cancelled,6000
+114,ORD1114,20-Mar-26,Yamarita,Food,2,1650,Cash,Completed,3300
+118,ORD1118,13-Nov-25,Yamarita,Food,2,1650,Transfer,Completed,3300
+119,ORD1119,29-Jul-24,Yam and egg sauce,Food,1,2950,Transfer,Cancelled,2950
+126,ORD1126,14-Dec-26,Beans,Food,1,1500,Card,Cancelled,1500
+127,ORD1127,8-Apr-25,Egusi soup,Food,1,2500,Transfer,Completed,2500
+131,ORD1131,11-Sep-26,Meaty rice,Food,1,2000,Transfer,Completed,2000
+133,ORD1133,1-Mar-26,Yam and egg sauce,Food,1,2950,Cash,Completed,2950
+138,ORD1138,3-Feb-24,White rice and stew,Food,1,1900,Card,Cancelled,1900
+148,ORD1148,17-Jun-25,White rice and stew,Food,4,1900,Card,Completed,7600
+150,ORD1150,22-Dec-24,Moi moi,Food,2,1000,Cash,Cancelled,2000
+152,ORD1152,11-Oct-25,Beans,Food,3,1500,Cash,Cancelled,4500
+154,ORD1154,28-May-25,Party jollof rice,Food,3,1500,Cash,Completed,4500
+155,ORD1155,22-Nov-25,Moi moi,Food,1,1000,Transfer,Cancelled,1000
+157,ORD1157,19-Jun-26,Moi moi,Food,2,1000,Card,Cancelled,2000
+158,ORD1158,28-Jan-26,Beans,Food,1,1500,Cash,Cancelled,1500
+161,ORD1161,30-Jul-25,Meaty rice,Food,4,2000,Card,Completed,8000
+162,ORD1162,19-Jan-26,White rice and stew,Food,1,1900,Transfer,Cancelled,1900
+166,ORD1166,24-Jan-26,Jollof rice,Food,3,1650,Card,Completed,4950
+168,ORD1168,8-Feb-24,Egusi soup,Food,2,2500,Transfer,Completed,5000
+171,ORD1171,1-Sep-25,Yamarita,Food,4,1650,Transfer,Cancelled,6600
+174,ORD1174,13-Apr-24,Yam and egg sauce,Food,1,2950,Cash,Completed,2950
+175,ORD1175,19-Nov-24,Asun rice,Food,4,1650,Transfer,Completed,6600
+176,ORD1176,20-Apr-25,Party jollof rice,Food,2,1500,Cash,Cancelled,3000
+178,ORD1178,29-Oct-26,Beans,Food,2,1500,Cash,Cancelled,3000
+180,ORD1180,4-Sep-26,Beans,Food,2,1500,Card,Completed,3000
+181,ORD1181,6-Jan-26,White rice and stew,Food,2,1900,Transfer,Cancelled,3800
+184,ORD1184,1-Nov-26,Meaty rice,Food,5,2000,Card,Completed,10000
+188,ORD1188,29-Sep-24,Party jollof rice,Food,5,1500,Cash,Cancelled,7500
+190,ORD1190,8-May-26,Fried rice,Food,2,1650,Card,Completed,3300
+191,ORD1191,31-Mar-24,Yam and egg sauce,Food,1,2950,Transfer,Cancelled,2950
+196,ORD1196,3-Jul-25,Meaty rice,Food,1,2000,Card,Cancelled,2000
+197,ORD1197,9-Mar-25,Asun rice,Food,5,1650,Cash,Cancelled,8250
+206,ORD1206,10-Apr-26,Party jollof rice,Food,1,1500,Card,Cancelled,1500
+208,ORD1208,6-Oct-25,Ofada rice,Food,4,2950,Cash,Cancelled,11800
+210,ORD1210,28-Nov-25,Local jollof rice,Food,3,2000,Card,Cancelled,6000
+213,ORD1213,27-Jun-24,Beans,Food,4,1500,Cash,Cancelled,6000
+216,ORD1216,12-Oct-26,Yam and egg sauce,Food,3,2950,Card,Cancelled,8850
+219,ORD1219,13-Feb-25,Macaroni,Food,1,1500,Cash,Cancelled,1500
+222,ORD1222,23-May-25,Spaghetti,Food,1,1500,Card,Cancelled,1500
+223,ORD1223,22-Jan-24,Spaghetti,Food,1,1500,Transfer,Completed,1500
+225,ORD1225,3-Dec-26,Vegetable soup,Food,6,2500,Transfer,Completed,15000
+226,ORD1226,3-Dec-25,Jollof rice,Food,3,1650,Card,Cancelled,4950
+227,ORD1227,9-Apr-26,Yamarita,Food,2,1650,Card,Completed,3300
+229,ORD1229,21-Jun-25,Macaroni,Food,3,1500,Card,Cancelled,4500
+231,ORD1231,3-Feb-26,Ofada rice,Food,2,2950,Transfer,Completed,5900
+233,ORD1233,25-Feb-26,Egusi soup,Food,4,2500,Cash,Completed,10000
+239,ORD1239,22-Apr-26,Beans,Food,2,1500,Transfer,Cancelled,3000
+240,ORD1240,15-Mar-26,Yam and egg sauce,Food,5,2950,Cash,Cancelled,14750
+244,ORD1244,11-Sep-24,Jollof rice,Food,4,1650,Card,Completed,6600
+246,ORD1246,13-Mar-25,Asun rice,Food,3,1650,Card,Completed,4950
+248,ORD1248,22-Dec-26,Local jollof rice,Food,4,2000,Transfer,Cancelled,8000
+249,ORD1249,26-Jun-24,Vegetable soup,Food,4,2500,Cash,Completed,10000
+251,ORD1251,26-Nov-26,Vegetable soup,Food,1,2500,Cash,Completed,2500
+256,ORD1256,25-Jun-24,Yam and egg sauce,Food,1,2950,Transfer,Completed,2950
+258,ORD1258,17-Nov-25,Jollof rice,Food,1,1650,Transfer,Completed,1650
+260,ORD1260,24-Aug-26,Fried rice,Food,1,1650,Cash,Cancelled,1650
+269,ORD1269,15-Sep-25,Moi moi,Food,3,1000,Card,Completed,3000
+271,ORD1271,25-Jan-24,Macaroni,Food,1,1500,Transfer,Completed,1500
+273,ORD1273,28-Mar-24,Macaroni,Food,4,1500,Card,Cancelled,6000
+274,ORD1274,25-Dec-25,Ofada rice,Food,2,2950,Transfer,Cancelled,5900
+275,ORD1275,28-Jun-24,Meaty rice,Food,2,2000,Transfer,Cancelled,4000
+277,ORD1277,24-Aug-26,Meaty rice,Food,2,2000,Transfer,Completed,4000
+280,ORD1280,1-Oct-26,Ofada rice,Food,1,2950,Transfer,Completed,2950
+281,ORD1281,28-Nov-25,Beans,Food,2,1500,Transfer,Cancelled,3000
+282,ORD1282,4-Feb-26,Local jollof rice,Food,3,2000,Transfer,Cancelled,6000
+284,ORD1284,29-Dec-24,Beans,Food,5,1500,Card,Completed,7500
+287,ORD1287,27-Apr-26,Moi moi,Food,1,1000,Cash,Completed,1000
+293,ORD1293,1-Jul-26,Ofada rice,Food,3,2950,Transfer,Completed,8850
+294,ORD1294,5-Dec-25,Party jollof rice,Food,3,1500,Card,Cancelled,4500
+296,ORD1296,9-Mar-25,Moi moi,Food,5,1000,Card,Cancelled,5000
+298,ORD1298,28-Apr-26,Macaroni,Food,1,1500,Transfer,Cancelled,1500
+300,ORD1300,21-Mar-26,Fried rice,Food,5,1650,Card,Cancelled,8250
+303,ORD1303,29-Sep-25,Local jollof rice,Food,1,2000,Cash,Completed,2000
+308,ORD1308,17-Sep-25,White rice and stew,Food,4,1900,Card,Cancelled,7600
+310,ORD1310,19-Nov-25,Local jollof rice,Food,3,2000,Transfer,Completed,6000
+311,ORD1311,7-Apr-26,Meaty rice,Food,4,2000,Card,Cancelled,8000
+317,ORD1317,25-Sep-26,Party jollof rice,Food,3,1500,Cash,Completed,4500
+320,ORD1320,29-Jul-24,Beans,Food,1,1500,Transfer,Cancelled,1500
+322,ORD1322,14-Feb-24,Vegetable soup,Food,1,2500,Transfer,Completed,2500
+332,ORD1332,16-Feb-26,Ofada rice,Food,2,2950,Card,Cancelled,5900
+333,ORD1333,9-May-24,Fried rice,Food,2,1650,Transfer,Completed,3300
+343,ORD1343,4-Mar-26,Spaghetti,Food,4,1500,Card,Cancelled,6000
+345,ORD1345,5-Mar-25,Egusi soup,Food,2,2500,Transfer,Cancelled,5000
+348,ORD1348,7-May-24,Ukwa,Food,1,2950,Transfer,Completed,2950
+356,ORD1356,2-Aug-25,White rice and stew,Food,5,1900,Cash,Cancelled,9500
+358,ORD1358,25-Feb-25,Spaghetti,Food,4,1500,Cash,Completed,6000
+365,ORD1365,22-Aug-24,Egusi soup,Food,4,2500,Cash,Cancelled,10000
+366,ORD1366,8-Feb-25,Spaghetti,Food,2,1500,Transfer,Completed,3000
+367,ORD1367,12-Oct-25,Egusi soup,Food,2,2500,Card,Completed,5000
+368,ORD1368,3-Oct-25,Asun rice,Food,4,1650,Transfer,Cancelled,6600
+370,ORD1370,5-Jun-24,White rice and stew,Food,1,1900,Cash,Completed,1900
+372,ORD1372,9-Aug-26,Beans,Food,1,1500,Cash,Cancelled,1500
+373,ORD1373,1-Jan-25,Moi moi,Food,1,1000,Cash,Completed,1000
+375,ORD1375,25-Oct-25,Fried rice,Food,3,1650,Transfer,Completed,4950
+378,ORD1378,17-Jan-25,Ukwa,Food,1,2950,Card,Cancelled,2950
+380,ORD1380,6-Dec-24,Meaty rice,Food,1,2000,Cash,Cancelled,2000
+382,ORD1382,2-Dec-25,Moi moi,Food,6,1000,Transfer,Cancelled,6000
+383,ORD1383,16-Jul-24,Ukwa,Food,1,2950,Transfer,Completed,2950
+387,ORD1387,17-May-26,White rice and stew,Food,5,1900,Transfer,Cancelled,9500
+388,ORD1388,28-Jan-26,Ofada rice,Food,2,2950,Transfer,Completed,5900
+390,ORD1390,7-Mar-26,Moi moi,Food,2,1000,Card,Completed,2000
+392,ORD1392,9-Oct-26,Ofada rice,Food,3,2950,Transfer,Completed,8850
+400,ORD1400,14-Apr-25,Vegetable soup,Food,2,2500,Transfer,Cancelled,5000
+407,ORD1407,2-Nov-24,Ukwa,Food,2,2950,Card,Cancelled,5900
+412,ORD1412,4-Dec-25,Moi moi,Food,4,1000,Card,Cancelled,4000
+414,ORD1414,7-Dec-24,Vegetable soup,Food,5,2500,Transfer,Completed,12500
+415,ORD1415,21-Jun-25,Spaghetti,Food,5,1500,Card,Completed,7500
+416,ORD1416,14-Dec-26,Beans,Food,4,1500,Transfer,Cancelled,6000
+420,ORD1420,4-Feb-26,Asun rice,Food,2,1650,Cash,Cancelled,3300
+421,ORD1421,14-May-26,Party jollof rice,Food,3,1500,Cash,Completed,4500
+422,ORD1422,16-Aug-25,Beans,Food,5,1500,Transfer,Completed,7500
+423,ORD1423,28-Jul-24,Ofada rice,Food,1,2950,Cash,Cancelled,2950
+428,ORD1428,28-Apr-25,Macaroni,Food,3,1500,Cash,Completed,4500
+430,ORD1430,29-Dec-25,Meaty rice,Food,3,2000,Transfer,Cancelled,6000
+436,ORD1436,6-Mar-24,Spaghetti,Food,2,1500,Cash,Cancelled,3000
+437,ORD1437,16-Aug-26,Party jollof rice,Food,5,1500,Card,Completed,7500
+440,ORD1440,7-Dec-24,Spaghetti,Food,2,1500,Card,Cancelled,3000
+444,ORD1444,10-Oct-24,Ukwa,Food,3,2950,Transfer,Completed,8850
+446,ORD1446,24-Apr-24,Party jollof rice,Food,4,1500,Cash,Completed,6000
+451,ORD1451,27-Apr-26,Macaroni,Food,1,1500,Transfer,Cancelled,1500
+454,ORD1454,7-Dec-26,Vegetable soup,Food,3,2500,Transfer,Completed,7500
+455,ORD1455,14-Dec-24,White rice and stew,Food,2,1900,Card,Cancelled,3800
+456,ORD1456,9-Feb-24,Spaghetti,Food,4,1500,Card,Completed,6000
+457,ORD1457,11-Feb-25,Ofada rice,Food,3,2950,Transfer,Completed,8850
+458,ORD1458,11-Dec-25,Jollof rice,Food,4,1650,Cash,Cancelled,6600
+459,ORD1459,6-Nov-24,Yamarita,Food,4,1650,Transfer,Completed,6600
+463,ORD1463,13-Jan-25,Beans,Food,1,1500,Card,Completed,1500
+465,ORD1465,8-Apr-25,Egusi soup,Food,3,2500,Cash,Completed,7500
+466,ORD1466,28-Dec-24,Local jollof rice,Food,5,2000,Card,Cancelled,10000
+467,ORD1467,18-Feb-26,Fried rice,Food,1,1650,Cash,Completed,1650
+470,ORD1470,4-Oct-24,Ofada rice,Food,4,2950,Cash,Cancelled,11800
+474,ORD1474,28-Jul-26,Asun rice,Food,4,1650,Card,Completed,6600
+476,ORD1476,3-Sep-25,Fried rice,Food,2,1650,Transfer,Completed,3300
+493,ORD1493,24-Feb-26,Spaghetti,Food,4,1500,Cash,Completed,6000
+500,ORD1500,22-Sep-25,Ofada rice,Food,4,2950,Cash,Completed,11800
+7,ORD1007,16-Feb-26,Barbecue chicken,Protein,2,3900,Cash,Cancelled,7800
+12,ORD1012,7-Jan-24,Barbecue chicken,Protein,2,3900,Card,Completed,7800
+16,ORD1016,25-Nov-26,Crunchy chicken,Protein,1,3900,Cash,Completed,3900
+22,ORD1022,7-Aug-25,Barbecue chicken,Protein,4,3900,Cash,Completed,15600
+26,ORD1026,23-Jul-24,Barbecue chicken,Protein,3,3900,Cash,Cancelled,11700
+27,ORD1027,11-Sep-25,Buka single,Protein,1,1000,Cash,Completed,1000
+29,ORD1029,27-Sep-26,Fish,Protein,5,3000,Cash,Cancelled,15000
+31,ORD1031,18-Sep-24,Charcolite chicken,Protein,1,3900,Transfer,Completed,3900
+45,ORD1045,19-Sep-26,Kpomo,Protein,3,1000,Transfer,Completed,3000
+50,ORD1050,7-Jan-25,Barbecue chicken,Protein,2,3900,Card,Cancelled,7800
+53,ORD1053,8-Jun-25,Barbecue chicken,Protein,1,3900,Cash,Completed,3900
+59,ORD1059,7-May-25,Beef,Protein,1,1200,Cash,Cancelled,1200
+73,ORD1073,29-Jun-24,Barbecue chicken,Protein,5,3900,Transfer,Cancelled,19500
+75,ORD1075,19-Sep-26,Crunchy chicken,Protein,2,3900,Transfer,Cancelled,7800
+77,ORD1077,13-Jul-25,Fish,Protein,5,3000,Transfer,Completed,15000
+81,ORD1081,16-Mar-24,Beef,Protein,1,1200,Card,Completed,1200
+87,ORD1087,6-Jun-25,Barbecue chicken,Protein,3,3900,Card,Cancelled,11700
+92,ORD1092,24-Oct-26,Kpomo,Protein,5,1000,Card,Completed,5000
+93,ORD1093,3-Jun-24,Barbecue chicken,Protein,4,3900,Card,Completed,15600
+98,ORD1098,29-Jun-26,Crunchy chicken,Protein,3,3900,Card,Completed,11700
+101,ORD1101,28-May-25,Buka single,Protein,2,1000,Card,Completed,2000
+107,ORD1107,16-Jul-24,Charcolite chicken,Protein,1,3900,Card,Cancelled,3900
+115,ORD1115,31-May-26,Beef,Protein,2,1200,Cash,Cancelled,2400
+122,ORD1122,25-Mar-24,Barbecue chicken,Protein,3,3900,Card,Completed,11700
+129,ORD1129,6-Aug-25,Crunchy chicken,Protein,2,3900,Cash,Cancelled,7800
+132,ORD1132,6-Jul-24,Charcolite chicken,Protein,3,3900,Transfer,Cancelled,11700
+137,ORD1137,8-Jan-26,Kpomo,Protein,1,1000,Card,Cancelled,1000
+143,ORD1143,24-Aug-25,Buka single,Protein,3,1000,Card,Cancelled,3000
+144,ORD1144,27-Mar-24,Crunchy chicken,Protein,4,3900,Transfer,Cancelled,15600
+147,ORD1147,21-Jan-26,Kpomo,Protein,2,1000,Transfer,Completed,2000
+153,ORD1153,23-Apr-24,Fish,Protein,2,3000,Transfer,Cancelled,6000
+160,ORD1160,14-Aug-26,Fish,Protein,4,3000,Card,Completed,12000
+170,ORD1170,26-Dec-25,Buka single,Protein,4,1000,Card,Cancelled,4000
+177,ORD1177,16-Jan-25,Beef,Protein,2,1200,Transfer,Cancelled,2400
+185,ORD1185,1-Jul-26,Fish,Protein,4,3000,Card,Completed,12000
+187,ORD1187,5-Mar-24,Turkey,Protein,4,7000,Card,Cancelled,28000
+189,ORD1189,18-May-26,Barbecue chicken,Protein,3,3900,Transfer,Completed,11700
+201,ORD1201,10-Dec-24,Barbecue chicken,Protein,6,3900,Cash,Completed,23400
+204,ORD1204,31-May-26,Fish,Protein,1,3000,Transfer,Cancelled,3000
+211,ORD1211,15-Jan-25,Charcolite chicken,Protein,2,3900,Cash,Cancelled,7800
+217,ORD1217,16-Nov-25,Crunchy chicken,Protein,2,3900,Cash,Cancelled,7800
+230,ORD1230,19-Dec-24,Barbecue chicken,Protein,1,3900,Card,Completed,3900
+238,ORD1238,29-Jul-25,Buka single,Protein,3,1000,Transfer,Completed,3000
+241,ORD1241,23-Jul-25,Fish,Protein,4,3000,Transfer,Completed,12000
+247,ORD1247,25-May-24,Turkey,Protein,1,7000,Cash,Completed,7000
+252,ORD1252,25-May-24,Beef,Protein,3,1200,Transfer,Completed,3600
+255,ORD1255,31-Oct-25,Buka single,Protein,1,1000,Cash,Completed,1000
+268,ORD1268,5-Oct-25,Barbecue chicken,Protein,2,3900,Cash,Completed,7800
+276,ORD1276,19-Sep-26,Turkey,Protein,3,7000,Cash,Cancelled,21000
+286,ORD1286,24-Jan-24,Crunchy chicken,Protein,2,3900,Card,Cancelled,7800
+291,ORD1291,28-Jun-24,Charcolite chicken,Protein,2,3900,Card,Completed,7800
+292,ORD1292,24-Aug-24,Turkey,Protein,3,7000,Card,Cancelled,21000
+304,ORD1304,13-Apr-24,Barbecue chicken,Protein,5,3900,Cash,Cancelled,19500
+305,ORD1305,2-Jul-26,Beef,Protein,3,1200,Transfer,Completed,3600
+307,ORD1307,11-Feb-24,Fish,Protein,5,3000,Cash,Completed,15000
+315,ORD1315,29-Aug-24,Barbecue chicken,Protein,1,3900,Transfer,Cancelled,3900
+316,ORD1316,3-Sep-25,Kpomo,Protein,2,1000,Transfer,Completed,2000
+318,ORD1318,29-Jun-24,Beef,Protein,5,1200,Transfer,Completed,6000
+321,ORD1321,1-Oct-24,Charcolite chicken,Protein,2,3900,Cash,Completed,7800
+334,ORD1334,24-May-25,Charcolite chicken,Protein,2,3900,Cash,Cancelled,7800
+335,ORD1335,4-Dec-24,Beef,Protein,2,1200,Cash,Completed,2400
+336,ORD1336,28-Jun-26,Barbecue chicken,Protein,5,3900,Cash,Completed,19500
+340,ORD1340,14-Oct-24,Beef,Protein,3,1200,Card,Completed,3600
+341,ORD1341,25-Jan-25,Barbecue chicken,Protein,1,3900,Transfer,Completed,3900
+342,ORD1342,9-Jan-24,Beef,Protein,3,1200,Cash,Completed,3600
+344,ORD1344,30-Sep-24,Crunchy chicken,Protein,3,3900,Transfer,Completed,11700
+347,ORD1347,6-Aug-24,Kpomo,Protein,2,1000,Transfer,Cancelled,2000
+357,ORD1357,17-Jun-24,Fish,Protein,1,3000,Cash,Cancelled,3000
+359,ORD1359,10-Nov-25,Barbecue chicken,Protein,3,3900,Card,Cancelled,11700
+360,ORD1360,8-Apr-26,Crunchy chicken,Protein,1,3900,Transfer,Completed,3900
+369,ORD1369,5-Aug-26,Turkey,Protein,1,7000,Cash,Completed,7000
+377,ORD1377,14-Sep-26,Beef,Protein,4,1200,Card,Completed,4800
+379,ORD1379,7-Mar-25,Turkey,Protein,2,7000,Cash,Completed,14000
+394,ORD1394,1-Feb-24,Kpomo,Protein,3,1000,Card,Completed,3000
+397,ORD1397,1-Aug-26,Barbecue chicken,Protein,2,3900,Card,Cancelled,7800
+398,ORD1398,20-Jan-24,Kpomo,Protein,5,1000,Cash,Cancelled,5000
+402,ORD1402,9-Jan-25,Beef,Protein,1,1200,Card,Cancelled,1200
+403,ORD1403,7-Mar-24,Buka single,Protein,2,1000,Card,Cancelled,2000
+406,ORD1406,3-Jan-25,Crunchy chicken,Protein,1,3900,Card,Completed,3900
+411,ORD1411,23-Oct-24,Barbecue chicken,Protein,4,3900,Cash,Completed,15600
+425,ORD1425,20-Aug-26,Buka single,Protein,4,1000,Transfer,Completed,4000
+431,ORD1431,30-Jan-25,Crunchy chicken,Protein,2,3900,Transfer,Cancelled,7800
+432,ORD1432,30-Sep-26,Buka single,Protein,4,1000,Cash,Cancelled,4000
+439,ORD1439,24-May-25,Kpomo,Protein,5,1000,Transfer,Cancelled,5000
+448,ORD1448,30-Oct-26,Crunchy chicken,Protein,2,3900,Transfer,Completed,7800
+460,ORD1460,1-Oct-25,Charcolite chicken,Protein,2,3900,Card,Completed,7800
+461,ORD1461,24-Oct-24,Charcolite chicken,Protein,1,3900,Cash,Completed,3900
+468,ORD1468,21-Mar-26,Kpomo,Protein,1,1000,Card,Cancelled,1000
+469,ORD1469,6-Dec-24,Barbecue chicken,Protein,3,3900,Transfer,Completed,11700
+477,ORD1477,7-Jan-26,Barbecue chicken,Protein,2,3900,Transfer,Completed,7800
+479,ORD1479,11-Aug-25,Turkey,Protein,3,7000,Transfer,Cancelled,21000
+480,ORD1480,3-Jan-25,Beef,Protein,2,1200,Cash,Completed,2400
+484,ORD1484,27-Apr-26,Barbecue chicken,Protein,3,3900,Transfer,Cancelled,11700
+488,ORD1488,21-Feb-24,Fish,Protein,3,3000,Cash,Completed,9000
+489,ORD1489,28-Sep-24,Kpomo,Protein,2,1000,Cash,Completed,2000
+490,ORD1490,1-Oct-25,Kpomo,Protein,2,1000,Transfer,Cancelled,2000
+491,ORD1491,28-Aug-24,Crunchy chicken,Protein,1,3900,Card,Completed,3900
+495,ORD1495,19-Apr-25,Turkey,Protein,3,7000,Transfer,Cancelled,21000
+497,ORD1497,29-Jul-24,Fish,Protein,1,3000,Card,Completed,3000
+499,ORD1499,28-Apr-25,Buka single,Protein,4,1000,Cash,Cancelled,4000
+1,ORD1001,16-Aug-24,Chocolate ice cream,Ice-cream,1,2700,Cash,Completed,2700
+3,ORD1003,15-May-26,Chocolate cake,Cake,3,10000,Card,Cancelled,30000
+6,ORD1006,28-Dec-25,Doughnut,Pastry,1,800,Cash,Completed,800
+8,ORD1008,2-Jul-25,Rock buns,Pastry,3,500,Transfer,Cancelled,1500
+11,ORD1011,24-Jan-24,Fruit bread,Bread,2,1400,Card,Completed,2800
+17,ORD1017,30-Apr-24,Vanilla cake,Cake,1,10000,Cash,Completed,10000
+18,ORD1018,26-Aug-26,Red velvet cake,Cake,1,10000,Card,Cancelled,10000
+19,ORD1019,20-Apr-24,Red velvet cake,Cake,5,10000,Cash,Cancelled,50000
+23,ORD1023,4-Oct-25,Fruit cake,Cake,2,10000,Cash,Completed,20000
+24,ORD1024,2-Sep-24,Rock buns,Pastry,1,500,Transfer,Cancelled,500
+32,ORD1032,12-Apr-26,Scones,Pastry,2,800,Cash,Completed,1600
+33,ORD1033,11-Nov-25,Fruit cake,Cake,2,10000,Cash,Cancelled,20000
+35,ORD1035,20-Dec-25,Meat pie,Pastry,3,1200,Card,Completed,3600
+36,ORD1036,27-Jun-25,Sliced bread,Bread,3,1400,Transfer,Completed,4200
+38,ORD1038,12-Sep-24,Mint ice cream,Ice-cream,4,2700,Cash,Cancelled,10800
+39,ORD1039,15-Feb-26,Mint ice cream,Ice-cream,3,2700,Cash,Cancelled,8100
+40,ORD1040,21-Oct-25,Sliced bread,Bread,4,1400,Card,Cancelled,5600
+42,ORD1042,25-Feb-26,Vanilla cake,Cake,1,10000,Cash,Completed,10000
+43,ORD1043,26-Nov-26,Chocolate cake,Cake,1,10000,Transfer,Cancelled,10000
+44,ORD1044,25-Jun-26,Black forest cake,Cake,4,10000,Cash,Cancelled,40000
+48,ORD1048,9-Mar-26,Black forest cake,Cake,2,10000,Cash,Cancelled,20000
+49,ORD1049,8-Apr-26,Fantasy roll,Pastry,1,500,Card,Completed,500
+52,ORD1052,4-Mar-24,Black forest cake,Cake,2,10000,Transfer,Completed,20000
+54,ORD1054,7-Feb-26,Jumbo roll,Pastry,2,1400,Transfer,Completed,2800
+55,ORD1055,25-Mar-24,Queen`s bread,Bread,3,1400,Card,Cancelled,4200
+56,ORD1056,9-Nov-24,Vanilla cake,Cake,3,10000,Transfer,Cancelled,30000
+57,ORD1057,17-May-25,Sausage roll,Pastry,2,800,Card,Cancelled,1600
+60,ORD1060,25-Jan-26,Mint ice cream,Ice-cream,3,2700,Card,Completed,8100
+63,ORD1063,2-Oct-26,Chocolate ice cream,Ice-cream,4,2700,Card,Cancelled,10800
+65,ORD1065,2-May-26,Fruit bread,Bread,5,1400,Transfer,Cancelled,7000
+66,ORD1066,3-May-24,Jumbo roll,Pastry,2,1400,Cash,Completed,2800
+70,ORD1070,21-Oct-26,Meat pie,Pastry,4,1200,Cash,Completed,4800
+71,ORD1071,5-Jul-25,Black forest cake,Cake,5,10000,Card,Cancelled,50000
+74,ORD1074,21-Apr-24,Beef burger,Pastry,5,3700,Cash,Cancelled,18500
+80,ORD1080,23-Feb-26,Queen`s bread,Bread,4,1400,Transfer,Completed,5600
+82,ORD1082,22-Oct-24,Red velvet cake,Cake,4,10000,Transfer,Cancelled,40000
+83,ORD1083,13-Jun-24,Strawberry ice cream,Ice-cream,4,2700,Cash,Completed,10800
+88,ORD1088,18-May-26,Chocolate ice cream,Ice-cream,4,2700,Transfer,Cancelled,10800
+89,ORD1089,28-Aug-25,Queen`s bread,Bread,4,1400,Transfer,Cancelled,5600
+90,ORD1090,16-Apr-25,Chicken pie,Pastry,3,1200,Transfer,Completed,3600
+91,ORD1091,21-Jun-26,Jumbo roll,Pastry,3,1400,Cash,Cancelled,4200
+97,ORD1097,12-Nov-24,Sliced bread,Bread,4,1400,Card,Completed,5600
+103,ORD1103,3-Dec-26,Red velvet cake,Cake,6,10000,Card,Cancelled,60000
+106,ORD1106,13-Jul-24,Beef burger,Pastry,2,3700,Cash,Completed,7400
+108,ORD1108,16-May-26,Mint ice cream,Ice-cream,3,2700,Card,Completed,8100
+113,ORD1113,17-Mar-25,Meat pie,Pastry,3,1200,Card,Completed,3600
+116,ORD1116,29-May-26,Queen`s bread,Bread,1,1400,Transfer,Cancelled,1400
+117,ORD1117,11-Jan-26,Chocolate cake,Cake,5,10000,Transfer,Cancelled,50000
+120,ORD1120,23-Oct-25,Caramel ice cream,Ice-cream,1,2700,Transfer,Completed,2700
+121,ORD1121,5-Nov-26,Scones,Pastry,3,800,Cash,Cancelled,2400
+123,ORD1123,21-Jun-24,Fantasy roll,Pastry,4,500,Card,Cancelled,2000
+124,ORD1124,23-Nov-25,Beef burger,Pastry,2,3700,Transfer,Completed,7400
+125,ORD1125,15-Jun-24,Fantasy roll,Pastry,5,500,Card,Cancelled,2500
+128,ORD1128,10-Feb-26,Tube bread,Bread,2,1400,Transfer,Completed,2800
+130,ORD1130,21-Jun-26,Caramel ice cream,Ice-cream,5,2700,Cash,Cancelled,13500
+134,ORD1134,25-Aug-26,Chicken pie,Pastry,4,1200,Cash,Completed,4800
+135,ORD1135,16-Dec-26,Fruit bread,Bread,3,1400,Card,Completed,4200
+136,ORD1136,21-Nov-26,Chocolate ice cream,Ice-cream,1,2700,Cash,Completed,2700
+139,ORD1139,24-Dec-24,Strawberry ice cream,Ice-cream,6,2700,Card,Completed,16200
+140,ORD1140,16-Feb-25,Chicken pie,Pastry,3,1200,Transfer,Completed,3600
+141,ORD1141,1-Jan-26,Chicken pie,Pastry,2,1200,Card,Cancelled,2400
+142,ORD1142,25-Nov-25,Chin chin,Pastry,3,1200,Transfer,Completed,3600
+145,ORD1145,16-Nov-26,Doughnut,Pastry,2,800,Cash,Completed,1600
+146,ORD1146,20-Jan-26,Strawberry ice cream,Ice-cream,1,2700,Cash,Completed,2700
+149,ORD1149,30-Jun-26,Vanilla cake,Cake,3,10000,Card,Cancelled,30000
+151,ORD1151,25-Jan-26,Fruit bread,Bread,3,1400,Card,Completed,4200
+156,ORD1156,3-Mar-24,Vanilla ice cream,Ice-cream,3,2700,Cash,Completed,8100
+159,ORD1159,6-May-26,Chin chin,Pastry,3,1200,Cash,Cancelled,3600
+163,ORD1163,26-Jul-25,Black forest cake,Cake,2,10000,Card,Cancelled,20000
+164,ORD1164,22-Oct-24,Black forest cake,Cake,3,10000,Cash,Completed,30000
+165,ORD1165,14-Oct-25,Sausage roll,Pastry,3,800,Card,Cancelled,2400
+167,ORD1167,15-Apr-24,Red velvet cake,Cake,4,10000,Transfer,Completed,40000
+169,ORD1169,9-Oct-24,Vanilla cake,Cake,4,10000,Card,Cancelled,40000
+172,ORD1172,6-Sep-24,Chicken pie,Pastry,4,1200,Card,Completed,4800
+173,ORD1173,24-Jun-26,Scones,Pastry,3,800,Transfer,Completed,2400
+179,ORD1179,30-Jan-25,Chicken pie,Pastry,3,1200,Cash,Completed,3600
+182,ORD1182,28-Mar-25,Doughnut,Pastry,3,800,Transfer,Completed,2400
+183,ORD1183,21-May-25,Black forest cake,Cake,4,10000,Transfer,Completed,40000
+186,ORD1186,5-Jun-25,Rock buns,Pastry,1,500,Cash,Completed,500
+192,ORD1192,18-Oct-25,Queen`s bread,Bread,2,1400,Transfer,Completed,2800
+193,ORD1193,24-May-26,Chocolate ice cream,Ice-cream,5,2700,Card,Completed,13500
+194,ORD1194,9-Feb-26,Jumbo roll,Pastry,2,1400,Cash,Cancelled,2800
+195,ORD1195,21-Dec-26,Beef burger,Pastry,1,3700,Transfer,Completed,3700
+198,ORD1198,18-Feb-26,Chicken pie,Pastry,3,1200,Transfer,Cancelled,3600
+199,ORD1199,17-Oct-25,Black forest cake,Cake,2,10000,Transfer,Cancelled,20000
+200,ORD1200,8-Nov-24,Chicken pie,Pastry,2,1200,Card,Cancelled,2400
+202,ORD1202,14-Jan-24,Black forest cake,Cake,3,10000,Transfer,Cancelled,30000
+203,ORD1203,26-Sep-26,Mint ice cream,Ice-cream,1,2700,Card,Completed,2700
+205,ORD1205,1-Jul-25,Scones,Pastry,4,800,Cash,Completed,3200
+207,ORD1207,14-Jul-24,Queen`s bread,Bread,5,1400,Card,Completed,7000
+209,ORD1209,10-Nov-25,Caramel ice cream,Ice-cream,1,2700,Card,Completed,2700
+212,ORD1212,11-Nov-24,Vanilla cake,Cake,1,10000,Card,Completed,10000
+214,ORD1214,26-Jan-24,Chin chin,Pastry,1,1200,Cash,Completed,1200
+215,ORD1215,8-Sep-25,Meat pie,Pastry,3,1200,Card,Cancelled,3600
+218,ORD1218,19-Aug-25,Sausage roll,Pastry,2,800,Card,Cancelled,1600
+220,ORD1220,21-May-24,Chicken pie,Pastry,4,1200,Transfer,Completed,4800
+221,ORD1221,16-May-26,Vanilla cake,Cake,5,10000,Card,Completed,50000
+224,ORD1224,20-Feb-24,Scones,Pastry,1,800,Card,Cancelled,800
+228,ORD1228,15-Mar-25,Vanilla cake,Cake,1,10000,Cash,Cancelled,10000
+232,ORD1232,7-Dec-24,Fruit bread,Bread,5,1400,Card,Completed,7000
+234,ORD1234,27-Mar-25,Black forest cake,Cake,2,10000,Cash,Completed,20000
+235,ORD1235,21-Jan-26,Meat pie,Pastry,3,1200,Transfer,Completed,3600
+236,ORD1236,7-Mar-24,Jumbo roll,Pastry,4,1400,Cash,Completed,5600
+237,ORD1237,19-Dec-25,Fruit cake,Cake,3,10000,Transfer,Cancelled,30000
+242,ORD1242,27-Jul-26,Red velvet cake,Cake,4,10000,Card,Cancelled,40000
+243,ORD1243,3-Aug-25,Sausage roll,Pastry,5,800,Transfer,Cancelled,4000
+245,ORD1245,10-Jul-24,Meat pie,Pastry,3,1200,Cash,Completed,3600
+250,ORD1250,21-Jun-24,Meat pie,Pastry,3,1200,Transfer,Cancelled,3600
+253,ORD1253,22-Aug-26,Black forest cake,Cake,2,10000,Card,Cancelled,20000
+254,ORD1254,23-Oct-26,Chocolate ice cream,Ice-cream,2,2700,Cash,Completed,5400
+257,ORD1257,24-Jan-24,Chocolate cake,Cake,2,10000,Card,Completed,20000
+259,ORD1259,18-Nov-24,Doughnut,Pastry,1,800,Cash,Completed,800
+261,ORD1261,17-Oct-25,Red velvet cake,Cake,1,10000,Cash,Cancelled,10000
+262,ORD1262,28-Sep-25,Chicken pie,Pastry,2,1200,Cash,Cancelled,2400
+263,ORD1263,7-Oct-26,Doughnut,Pastry,2,800,Transfer,Cancelled,1600
+264,ORD1264,20-Jan-24,Chocolate ice cream,Ice-cream,3,2700,Cash,Completed,8100
+265,ORD1265,27-Jul-25,Vanilla cake,Cake,5,10000,Transfer,Completed,50000
+266,ORD1266,14-Jul-24,Sliced bread,Bread,1,1400,Card,Cancelled,1400
+267,ORD1267,30-Oct-25,Rock buns,Pastry,2,500,Cash,Cancelled,1000
+270,ORD1270,4-Sep-25,Caramel ice cream,Ice-cream,4,2700,Cash,Completed,10800
+272,ORD1272,14-Jun-25,Sliced bread,Bread,2,1400,Cash,Cancelled,2800
+278,ORD1278,25-Mar-25,Black forest cake,Cake,2,10000,Transfer,Cancelled,20000
+279,ORD1279,27-Feb-24,Sliced bread,Bread,2,1400,Card,Cancelled,2800
+283,ORD1283,24-Sep-26,Chocolate ice cream,Ice-cream,3,2700,Transfer,Cancelled,8100
+285,ORD1285,1-Aug-24,Chocolate ice cream,Ice-cream,2,2700,Cash,Cancelled,5400
+288,ORD1288,11-Feb-24,Chicken pie,Pastry,2,1200,Transfer,Completed,2400
+289,ORD1289,15-Sep-26,Fantasy roll,Pastry,4,500,Cash,Cancelled,2000
+290,ORD1290,27-Jun-25,Chocolate cake,Cake,4,10000,Card,Completed,40000
+295,ORD1295,27-Apr-25,Queen`s bread,Bread,1,1400,Card,Completed,1400
+297,ORD1297,17-May-24,Red velvet cake,Cake,3,10000,Transfer,Cancelled,30000
+299,ORD1299,24-Jun-25,Beef burger,Pastry,1,3700,Transfer,Cancelled,3700
+301,ORD1301,3-Oct-26,Meat pie,Pastry,2,1200,Card,Cancelled,2400
+302,ORD1302,3-May-26,Red velvet cake,Cake,5,10000,Transfer,Completed,50000
+306,ORD1306,26-Feb-24,Chicken pie,Pastry,2,1200,Card,Cancelled,2400
+309,ORD1309,2-Dec-26,Caramel ice cream,Ice-cream,4,2700,Cash,Cancelled,10800
+312,ORD1312,13-Mar-24,Fruit cake,Cake,3,10000,Transfer,Cancelled,30000
+313,ORD1313,4-Jan-26,Mint ice cream,Ice-cream,2,2700,Card,Completed,5400
+314,ORD1314,18-Nov-25,Caramel ice cream,Ice-cream,3,2700,Transfer,Cancelled,8100
+319,ORD1319,3-Feb-26,Red velvet cake,Cake,2,10000,Card,Cancelled,20000
+323,ORD1323,8-Apr-24,Tube bread,Bread,1,1400,Card,Cancelled,1400
+324,ORD1324,9-Nov-24,Chocolate cake,Cake,5,10000,Transfer,Completed,50000
+325,ORD1325,2-Aug-24,Beef burger,Pastry,1,3700,Transfer,Completed,3700
+326,ORD1326,19-Apr-26,Scones,Pastry,2,800,Cash,Completed,1600
+327,ORD1327,1-Jul-24,Mint ice cream,Ice-cream,2,2700,Cash,Cancelled,5400
+328,ORD1328,18-Apr-25,Strawberry ice cream,Ice-cream,1,2700,Card,Cancelled,2700
+329,ORD1329,2-Oct-25,Caramel ice cream,Ice-cream,2,2700,Card,Cancelled,5400
+330,ORD1330,9-Jul-24,Red velvet cake,Cake,4,10000,Transfer,Cancelled,40000
+331,ORD1331,7-Dec-24,Beef burger,Pastry,2,3700,Transfer,Cancelled,7400
+337,ORD1337,24-Apr-26,Rock buns,Pastry,3,500,Card,Cancelled,1500
+338,ORD1338,21-Apr-24,Doughnut,Pastry,5,800,Cash,Completed,4000
+339,ORD1339,30-Mar-25,Black forest cake,Cake,3,10000,Cash,Completed,30000
+346,ORD1346,24-Aug-24,Vanilla cake,Cake,5,10000,Card,Completed,50000
+349,ORD1349,7-Mar-26,Fruit cake,Cake,3,10000,Card,Cancelled,30000
+350,ORD1350,2-Oct-25,Caramel ice cream,Ice-cream,2,2700,Transfer,Cancelled,5400
+351,ORD1351,6-Feb-25,Black forest cake,Cake,2,10000,Cash,Completed,20000
+352,ORD1352,24-Mar-24,Chin chin,Pastry,3,1200,Card,Completed,3600
+353,ORD1353,8-Sep-25,Chocolate ice cream,Ice-cream,3,2700,Transfer,Completed,8100
+354,ORD1354,6-Apr-26,Beef burger,Pastry,3,3700,Transfer,Cancelled,11100
+355,ORD1355,19-Jan-24,Fruit bread,Bread,1,1400,Cash,Cancelled,1400
+361,ORD1361,28-May-24,Chocolate cake,Cake,3,10000,Card,Cancelled,30000
+362,ORD1362,4-Mar-24,Rock buns,Pastry,4,500,Cash,Cancelled,2000
+363,ORD1363,3-Feb-26,Caramel ice cream,Ice-cream,2,2700,Card,Completed,5400
+364,ORD1364,6-Mar-25,Jumbo roll,Pastry,4,1400,Cash,Cancelled,5600
+371,ORD1371,17-Jun-25,Fruit bread,Bread,2,1400,Transfer,Cancelled,2800
+374,ORD1374,25-Sep-26,Black forest cake,Cake,2,10000,Card,Completed,20000
+376,ORD1376,14-Feb-26,Chin chin,Pastry,3,1200,Card,Cancelled,3600
+381,ORD1381,23-Aug-26,Tube bread,Bread,2,1400,Transfer,Cancelled,2800
+384,ORD1384,2-Jun-26,Caramel ice cream,Ice-cream,4,2700,Card,Cancelled,10800
+385,ORD1385,19-Jul-24,Sliced bread,Bread,1,1400,Cash,Completed,1400
+386,ORD1386,6-Dec-26,Queen`s bread,Bread,3,1400,Transfer,Cancelled,4200
+389,ORD1389,15-Apr-25,Fruit cake,Cake,2,10000,Transfer,Completed,20000
+391,ORD1391,12-Jun-24,Doughnut,Pastry,4,800,Transfer,Completed,3200
+393,ORD1393,4-May-25,Doughnut,Pastry,3,800,Card,Completed,2400
+395,ORD1395,2-Feb-25,Tube bread,Bread,2,1400,Transfer,Cancelled,2800
+396,ORD1396,27-Aug-24,Fantasy roll,Pastry,3,500,Cash,Cancelled,1500
+399,ORD1399,25-Dec-25,Sausage roll,Pastry,3,800,Cash,Cancelled,2400
+401,ORD1401,14-Jan-24,Vanilla ice cream,Ice-cream,5,2700,Transfer,Cancelled,13500
+404,ORD1404,18-Jan-24,Chocolate cake,Cake,2,10000,Card,Completed,20000
+405,ORD1405,23-Aug-26,Meat pie,Pastry,5,1200,Card,Cancelled,6000
+408,ORD1408,7-Apr-24,Fruit bread,Bread,3,1400,Card,Cancelled,4200
+409,ORD1409,7-Jan-26,Doughnut,Pastry,1,800,Transfer,Completed,800
+410,ORD1410,23-Dec-24,Queen`s bread,Bread,6,1400,Card,Cancelled,8400
+413,ORD1413,2-Dec-26,Fruit cake,Cake,1,10000,Transfer,Completed,10000
+417,ORD1417,30-Jun-26,Fruit bread,Bread,4,1400,Transfer,Cancelled,5600
+418,ORD1418,13-Sep-26,Scones,Pastry,3,800,Cash,Completed,2400
+419,ORD1419,10-Aug-25,Scones,Pastry,5,800,Transfer,Completed,4000
+424,ORD1424,30-Sep-25,Beef burger,Pastry,1,3700,Card,Completed,3700
+426,ORD1426,26-Jun-26,Chin chin,Pastry,1,1200,Transfer,Cancelled,1200
+427,ORD1427,20-Nov-24,Sausage roll,Pastry,1,800,Cash,Completed,800
+429,ORD1429,31-Aug-26,Sliced bread,Bread,2,1400,Card,Completed,2800
+433,ORD1433,23-Jun-25,Chicken pie,Pastry,4,1200,Card,Completed,4800
+434,ORD1434,9-May-24,Sausage roll,Pastry,4,800,Card,Cancelled,3200
+435,ORD1435,21-Oct-25,Strawberry ice cream,Ice-cream,2,2700,Card,Completed,5400
+438,ORD1438,24-May-24,Red velvet cake,Cake,1,10000,Cash,Completed,10000
+441,ORD1441,24-Apr-26,Doughnut,Pastry,2,800,Transfer,Cancelled,1600
+442,ORD1442,15-Jul-26,Doughnut,Pastry,3,800,Card,Completed,2400
+443,ORD1443,30-Mar-25,Jumbo roll,Pastry,3,1400,Card,Cancelled,4200
+445,ORD1445,7-Jun-24,Red velvet cake,Cake,1,10000,Transfer,Cancelled,10000
+447,ORD1447,22-Feb-26,Chocolate ice cream,Ice-cream,2,2700,Transfer,Cancelled,5400
+449,ORD1449,28-Mar-26,Fruit bread,Bread,2,1400,Card,Cancelled,2800
+450,ORD1450,5-Feb-25,Strawberry ice cream,Ice-cream,3,2700,Transfer,Completed,8100
+452,ORD1452,25-Oct-24,Vanilla ice cream,Ice-cream,3,2700,Cash,Completed,8100
+453,ORD1453,29-Oct-24,Vanilla ice cream,Ice-cream,1,2700,Cash,Completed,2700
+462,ORD1462,14-Oct-25,Black forest cake,Cake,4,10000,Cash,Completed,40000
+464,ORD1464,3-Sep-26,Chocolate cake,Cake,3,10000,Cash,Completed,30000
+471,ORD1471,1-Dec-24,Sausage roll,Pastry,5,800,Card,Completed,4000
+472,ORD1472,18-Feb-26,Chin chin,Pastry,2,1200,Transfer,Completed,2400
+473,ORD1473,22-Sep-25,Beef burger,Pastry,2,3700,Cash,Cancelled,7400
+475,ORD1475,14-Jan-24,Tube bread,Bread,2,1400,Cash,Completed,2800
+478,ORD1478,22-Aug-26,Chicken pie,Pastry,5,1200,Cash,Completed,6000
+481,ORD1481,29-Apr-26,Vanilla ice cream,Ice-cream,2,2700,Cash,Cancelled,5400
+482,ORD1482,3-Nov-26,Jumbo roll,Pastry,3,1400,Cash,Cancelled,4200
+483,ORD1483,8-Sep-26,Fantasy roll,Pastry,4,500,Transfer,Cancelled,2000
+485,ORD1485,15-May-24,Scones,Pastry,4,800,Card,Completed,3200
+486,ORD1486,27-Aug-24,Tube bread,Bread,3,1400,Card,Completed,4200
+487,ORD1487,14-Jul-26,Doughnut,Pastry,2,800,Cash,Cancelled,1600
+492,ORD1492,3-Aug-25,Vanilla cake,Cake,3,10000,Card,Completed,30000
+494,ORD1494,11-Aug-26,Black forest cake,Cake,4,10000,Transfer,Cancelled,40000
+496,ORD1496,17-Jul-26,Sausage roll,Pastry,4,800,Card,Completed,3200
+498,ORD1498,14-May-25,Vanilla ice cream,Ice-cream,3,2700,Card,Cancelled,8100

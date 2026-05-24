@@ -1,0 +1,501 @@
+ID,Order_ID,Order_Date,Product,Category,Quantity,Price,Payment Method,Status,Total
+1,ORD1001,2024-08-16, chocolate ice cream ,Ice-cream,1,1000,Cash,Completed,1000
+2,ORD1002,2025-03-23,party jollof rice,food,5,3250,Cash,Completed,16250
+3,ORD1003,2026-05-15,chocolate cake,Cake,3,4000,Card,Cancelled,12000
+4,ORD1004,2026-07-29,fried rice,food,3,3000,Transfer,Completed,9000
+5,ORD1005,2025-04-11,fried rice,food,1,5000,Card,Completed,5000
+6,ORD1006,2025-12-28,doughnut,pastry,1,1950,Cash,Completed,1950
+7,ORD1007,2026-02-16,barbecue chicken,protein,2,500,Cash,Cancelled,1000
+8,ORD1008,2025-07-02, rock buns ,pastry,3,5000,Transfer,Cancelled,15000
+9,ORD1009,2025-06-26, ukwa ,food,4,4000,Cash,Cancelled,16000
+10,ORD1010,2024-04-06,party jollof rice,Food,5,5200,Card,Cancelled,26000
+11,ORD1011,2024-01-24,fruit bread,Bread,2,2400,Card,Completed,4800
+12,ORD1012,2024-01-07,barbecue chicken,protein,2,1300,Card,Completed,2600
+13,ORD1013,2026-02-04,ukwa,food,1,two thousand,Card,Cancelled,
+14,ORD1014,2024-04-28,yam and egg sauce,,5,1950,Card,Completed,9750
+15,ORD1015,2026-12-16,white rice and stew,food,3,6000,Transfer,Cancelled,18000
+16,ORD1016,2026-11-25,crunchy chicken,,1,2000,Cash,Completed,2000
+17,ORD1017,2024-04-30,vanilla cake,cake,1,2500,Cash,Completed,2500
+18,ORD1018,2026-08-26,red velvet cake,cake,1,4000,Card,Cancelled,4000
+19,ORD1019,2024-04-20,red velvet cake,,5,1300,Cash,Cancelled,6500
+20,ORD1020,2026-05-14,beans,food,1,two thousand,Transfer,Completed,
+21,ORD1021,2025-04-29,party jollof rice,food,4,1500,Card,Cancelled,6000
+22,ORD1022,2025-08-07,barbecue chicken,protein,4,2500,Cash,Completed,10000
+23,ORD1023,2025-10-04, fruit cake ,cake,two,two thousand,Cash,Completed,
+24,ORD1024,2024-09-02,rock buns,pastry,1,4000,Transfer,Cancelled,4000
+25,ORD1025,2025-02-22,white rice and stew,food,2,3250,Cash,Completed,6500
+26,ORD1026,2024-07-23, barbecue chicken ,protein,3,2000,Cash,Cancelled,6000
+27,ORD1027,2025-09-11,buka single,protein,1,2500,Cash,Completed,2500
+28,ORD1028,2024-08-24,white rice and stew,food,3,3900,Transfer,Cancelled,11700
+29,ORD1029,2026-09-27,fish,,5,two thousand,Cash,Cancelled,
+30,ORD1030,2026-06-23,moi moi,,1,1500,Card,Completed,1500
+31,ORD1031,2024-09-18, charcolite chicken ,protein,1,2000,Transfer,Completed,2000
+32,ORD1032,2026-04-12,scones,pastry,2,1950,Cash,Completed,3900
+33,ORD1033,2025-11-11,fruit cake,cake,2,1000,Cash,Cancelled,2000
+34,ORD1034,2025-02-12,yamarita,food,2,2000,Card,Completed,4000
+35,ORD1035,2025-12-20,meat pie,pastry,3,1300,Card,Completed,3900
+36,ORD1036,2025-06-27, sliced bread ,bread,3,1000,Transfer,Completed,3000
+37,ORD1037,2024-03-31,white rice and stew,Food,2,1300,Card,Cancelled,2600
+38,ORD1038,2024-09-12,mint ice cream,Ice-cream,4,2500,Cash,Cancelled,10000
+39,ORD1039,2026-02-15,mint ice cream,Ice-cream,3,650,Cash,Cancelled,1950
+40,ORD1040,2025-10-21,sliced bread,bread,4,1500,Card,Cancelled,6000
+41,ORD1041,2025-04-26,party jollof rice,food,three,1300,Transfer,Completed,
+42,ORD1042,2026-02-25,vanilla cake,cake,1,1000,Cash,Completed,1000
+43,ORD1043,2026-11-26,chocolate cake,cake,1,5000,Transfer,Cancelled,5000
+44,ORD1044,2026-06-25,black forest cake,cake,4,5000,Cash,Cancelled,20000
+45,ORD1045,2026-09-19,kpomo,,3,3900,Transfer,Completed,11700
+46,ORD1046,2024-11-04,beans,food,1,3000,Card,Completed,3000
+47,ORD1047,2026-05-10,vegetable soup,food,1,5200,Card,Cancelled,5200
+48,ORD1048,2026-03-09,black forest cake,cake,2,2500,Cash,Cancelled,5000
+49,ORD1049,2026-04-08,fantasy roll,pastry,1,500,Card,Completed,500
+50,ORD1050,2025-01-07, barbecue chicken ,protein,2,3200,Card,Cancelled,6400
+51,ORD1051,2026-08-21, party jollof rice ,food,3,1000,Transfer,Completed,3000
+52,ORD1052,2024-03-04,black forest cake,,2,5000,Transfer,Completed,10000
+53,ORD1053,2025-06-08,barbecue chicken,Protein,1,1950,Cash,Completed,1950
+54,ORD1054,2026-02-07,jumbo roll,,2,3250,Transfer,Completed,6500
+55,ORD1055,2024-03-25,queen’s bread,bread,three,5000,Card,Cancelled,
+56,ORD1056,2024-11-09,vanilla cake,cake,3,6500,Transfer,Cancelled,19500
+57,ORD1057,2025-05-17,sausage roll,Pastry,2,5200,Card,Cancelled,10400
+58,ORD1058,2026-09-25,ofada rice,food,3,2000,Transfer,Cancelled,6000
+59,ORD1059,2025-05-07,beef,protein,1,2000,Cash,Cancelled,2000
+60,ORD1060,2026-01-25,mint ice cream,Ice-cream,3,6500,Card,Completed,19500
+61,ORD1061,2025-01-29,macaroni,food,1,4000,Transfer,Cancelled,4000
+62,ORD1062,2025-02-01,spaghetti,food,2,650,Transfer,Completed,1300
+63,ORD1063,2026-10-02, chocolate ice cream ,Ice-cream,4,1500,Card,Cancelled,6000
+64,ORD1064,2024-05-13,macaroni,Food,1,2500,Cash,Completed,2500
+65,ORD1065,2026-05-02,fruit bread,bread,5,6500,Transfer,Cancelled,32500
+66,ORD1066,2024-05-03,jumbo roll,pastry,2,2500,Cash,Completed,5000
+67,ORD1067,2024-06-02,ofada rice,food,5,2600,Card,Cancelled,13000
+68,ORD1068,2025-04-23,local jollof rice,food,2,2000,Card,Completed,4000
+69,ORD1069,2024-05-02,local jollof rice,food,3,5000,Transfer,Cancelled,15000
+70,ORD1070,2026-10-21,meat pie,pastry,4,two thousand,Cash,Completed,
+71,ORD1071,2025-07-05,black forest cake,cake,5,1950,Card,Cancelled,9750
+72,ORD1072,2026-08-20,party jollof rice,food,2,5000,Card,Completed,10000
+73,ORD1073,2024-06-29,barbecue chicken,protein,5,650,Transfer,Cancelled,3250
+74,ORD1074,2024-04-21,beef burger,pastry,5,2600,Cash,Cancelled,13000
+75,ORD1075,2026-09-19, crunchy chicken ,protein,2,3250,Transfer,Cancelled,6500
+76,ORD1076,2025-04-05,party jollof rice,food,1,1950,Transfer,Cancelled,1950
+77,ORD1077,2025-07-13,fish,protein,5,5200,Transfer,Completed,26000
+78,ORD1078,2025-07-19,local jollof rice,food,3,3250,Transfer,Cancelled,9750
+79,ORD1079,2026-07-03,ukwa,food,4,3000,Transfer,Completed,12000
+80,ORD1080,2026-02-23,queen’s bread,,4,4000,Transfer,Completed,16000
+81,ORD1081,2024-03-16, beef ,protein,1,6500,Card,Completed,6500
+82,ORD1082,2024-10-22,red velvet cake,cake,4,2500,Transfer,Cancelled,10000
+83,ORD1083,2024-06-13,strawberry ice cream,Ice-cream,4,5000,Cash,Completed,20000
+84,ORD1084,2025-08-11,yam and egg sauce,food,1,1000,Transfer,Cancelled,1000
+85,ORD1085,2024-04-04,jollof rice,Food,4,4000,Cash,Completed,16000
+86,ORD1086,2024-06-10,ofada rice,food,4,1500,Transfer,Cancelled,6000
+87,ORD1087,2025-06-06,barbecue chicken,protein,3,two thousand,Card,Cancelled,
+88,ORD1088,2026-05-18,chocolate ice cream,Ice-cream,4,1000,Transfer,Cancelled,4000
+89,ORD1089,2025-08-28,queen’s bread,bread,4,500,Transfer,Cancelled,2000
+90,ORD1090,2025-04-16,chicken pie,pastry,3,1500,Transfer,Completed,4500
+91,ORD1091,2026-06-21, jumbo roll ,pastry,3,5200,Cash,Cancelled,15600
+92,ORD1092,2026-10-24,kpomo,protein,5,3250,Card,Completed,16250
+93,ORD1093,2024-06-03, barbecue chicken ,protein,4,3000,Card,Completed,12000
+94,ORD1094,2024-09-10,white rice and stew,food,4,3000,Cash,Cancelled,12000
+95,ORD1095,2025-11-02,jollof rice,,5,3250,Cash,Completed,16250
+96,ORD1096,2024-03-17,fried rice,,2,3900,Transfer,Cancelled,7800
+97,ORD1097,2024-11-12,sliced bread,bread,4,two thousand,Card,Completed,
+98,ORD1098,2026-06-29,crunchy chicken,,3,two thousand,Card,Completed,
+99,ORD1099,2026-07-20, macaroni ,food,three,2000,Transfer,Completed,
+100,ORD1100,2025-02-28,local jollof rice,food,2,500,Cash,Completed,1000
+101,ORD1101,2025-05-28,buka single,Protein,two,two thousand,Card,Completed,
+102,ORD1102,2026-05-12,beans,food,3,1000,Cash,Completed,3000
+103,ORD1103,2026-12-03,red velvet cake,,6,6000,Card,Cancelled,36000
+104,ORD1104,2024-06-14,local jollof rice,Food,3,2500,Transfer,Cancelled,7500
+105,ORD1105,2024-08-22,spaghetti,food,2,2000,Card,Cancelled,4000
+106,ORD1106,2024-07-13,beef burger,pastry,2,two thousand,Cash,Completed,
+107,ORD1107,2024-07-16,charcolite chicken,protein,1,3000,Card,Cancelled,3000
+108,ORD1108,2026-05-16,mint ice cream,Ice-cream,3,2600,Card,Completed,7800
+109,ORD1109,2025-12-18,spaghetti,food,3,750,Transfer,Cancelled,2250
+110,ORD1110,2025-01-04,jollof rice,food,two,two thousand,Transfer,Completed,
+111,ORD1111,2026-12-22,party jollof rice,food,4,4500,Transfer,Completed,18000
+112,ORD1112,2024-11-14,meaty rice,food,3,4000,Card,Cancelled,12000
+113,ORD1113,2025-03-17,meat pie,Pastry,3,5000,Card,Completed,15000
+114,ORD1114,2026-03-20,yamarita,Food,2,2500,Cash,Completed,5000
+115,ORD1115,2026-05-31,beef,protein,two,two thousand,Cash,Cancelled,
+116,ORD1116,2026-05-29,queen’s bread,bread,1,3000,Transfer,Cancelled,3000
+117,ORD1117,2026-01-11, chocolate cake ,cake,5,5200,Transfer,Cancelled,26000
+118,ORD1118,2025-11-13,yamarita,Food,2,3000,Transfer,Completed,6000
+119,ORD1119,2024-07-29, yam and egg sauce ,Food,1,5000,Transfer,Cancelled,5000
+120,ORD1120,2025-10-23,caramel ice cream,Ice-cream,1,2500,Transfer,Completed,2500
+121,ORD1121,2026-11-05, scones ,,3,1000,Cash,Cancelled,3000
+122,ORD1122,2024-03-25,barbecue chicken,protein,3,1500,Card,Completed,4500
+123,ORD1123,2024-06-21,fantasy roll,Pastry,4,1500,Card,Cancelled,6000
+124,ORD1124,2025-11-23,beef burger,Pastry,two,5200,Transfer,Completed,
+125,ORD1125,2024-06-15,fantasy roll,Pastry,5,1300,Card,Cancelled,6500
+126,ORD1126,2026-12-14, beans ,food,1,2250,Card,Cancelled,2250
+127,ORD1127,2025-04-08,egusi soup,Food,1,500,Transfer,Completed,500
+128,ORD1128,2026-02-10,tube bread,Bread,2,500,Transfer,Completed,1000
+129,ORD1129,2025-08-06,crunchy chicken,protein,2,5000,Cash,Cancelled,10000
+130,ORD1130,2026-06-21,caramel ice cream,Ice-cream,5,2600,Cash,Cancelled,13000
+131,ORD1131,2026-09-11,meaty rice,food,1,1500,Transfer,Completed,1500
+132,ORD1132,2024-07-06,charcolite chicken,protein,3,two thousand,Transfer,Cancelled,
+133,ORD1133,2026-03-01,yam and egg sauce,,1,3900,Cash,Completed,3900
+134,ORD1134,2026-08-25,chicken pie,Pastry,4,two thousand,Cash,Completed,
+135,ORD1135,2026-12-16,fruit bread,bread,three,two thousand,Card,Completed,
+136,ORD1136,2026-11-21,chocolate ice cream,Ice-cream,1,2600,Cash,Completed,2600
+137,ORD1137,2026-01-08, kpomo ,protein,1,two thousand,Card,Cancelled,
+138,ORD1138,2024-02-03,white rice and stew,Food,1,3900,Card,Cancelled,3900
+139,ORD1139,2024-12-24,strawberry ice cream,Ice-cream,6,two thousand,Card,Completed,
+140,ORD1140,2025-02-16, chicken pie ,,3,6500,Transfer,Completed,19500
+141,ORD1141,2026-01-01,chicken pie,Pastry,2,2400,Card,Cancelled,4800
+142,ORD1142,2025-11-25,chin chin,pastry,3,two thousand,Transfer,Completed,
+143,ORD1143,2025-08-24,buka single,Protein,3,5200,Card,Cancelled,15600
+144,ORD1144,2024-03-27,crunchy chicken,protein,4,two thousand,Transfer,Cancelled,
+145,ORD1145,2026-11-16,doughnut,pastry,2,two thousand,Cash,Completed,
+146,ORD1146,2026-01-20,strawberry ice cream,,1,2400,Cash,Completed,2400
+147,ORD1147,2026-01-21,kpomo,protein,two,4000,Transfer,Completed,
+148,ORD1148,2025-06-17,white rice and stew,food,4,1500,Card,Completed,6000
+149,ORD1149,2026-06-30,vanilla cake,cake,3,1000,Card,Cancelled,3000
+150,ORD1150,2024-12-22,moi moi,food,2,2600,Cash,Cancelled,5200
+151,ORD1151,2026-01-25,fruit bread,bread,three,6500,Card,Completed,
+152,ORD1152,2025-10-11,beans,food,3,1950,Cash,Cancelled,5850
+153,ORD1153,2024-04-23,fish,protein,2,2000,Transfer,Cancelled,4000
+154,ORD1154,2025-05-28,party jollof rice,food,3,1000,Cash,Completed,3000
+155,ORD1155,2025-11-22,moi moi,food,1,3250,Transfer,Cancelled,3250
+156,ORD1156,2024-03-03,vanilla ice cream,Ice-cream,3,5200,Cash,Completed,15600
+157,ORD1157,2026-06-19,moi moi,food,2,3000,Card,Cancelled,6000
+158,ORD1158,2026-01-28,beans,Food,1,1600,Cash,Cancelled,1600
+159,ORD1159,2026-05-06,chin chin,pastry,3,3000,Cash,Cancelled,9000
+160,ORD1160,2026-08-14,fish,,4,2000,Card,Completed,8000
+161,ORD1161,2025-07-30,meaty rice,food,4,500,Card,Completed,2000
+162,ORD1162,2026-01-19,white rice and stew,food,1,two thousand,Transfer,Cancelled,
+163,ORD1163,2025-07-26,black forest cake,cake,2,5200,Card,Cancelled,10400
+164,ORD1164,2024-10-22,black forest cake,cake,three,5000,Cash,Completed,
+165,ORD1165,2025-10-14,sausage roll,pastry,3,5000,Card,Cancelled,15000
+166,ORD1166,2026-01-24,jollof rice,Food,3,650,Card,Completed,1950
+167,ORD1167,2024-04-15,red velvet cake,Cake,4,two thousand,Transfer,Completed,
+168,ORD1168,2024-02-08,egusi soup,food,2,5000,Transfer,Completed,10000
+169,ORD1169,2024-10-09,vanilla cake,cake,4,3000,Card,Cancelled,12000
+170,ORD1170,2025-12-26,buka single,protein,4,3000,Card,Cancelled,12000
+171,ORD1171,2025-09-01,yamarita,food,4,3000,Transfer,Cancelled,12000
+172,ORD1172,2024-09-06,chicken pie,pastry,4,1500,Card,Completed,6000
+173,ORD1173,2026-06-24,scones,pastry,3,2500,Transfer,Completed,7500
+174,ORD1174,2024-04-13,yam and egg sauce,food,1,3900,Cash,Completed,3900
+175,ORD1175,2024-11-19,Asun rice,food,4,2500,Transfer,Completed,10000
+176,ORD1176,2025-04-20,party jollof rice,food,2,1950,Cash,Cancelled,3900
+177,ORD1177,2025-01-16,beef,protein,two,2400,Transfer,Cancelled,
+178,ORD1178,2026-10-29,beans,Food,2,2500,Cash,Cancelled,5000
+179,ORD1179,2025-01-30,chicken pie,pastry,3,800,Cash,Completed,2400
+180,ORD1180,2026-09-04,beans,food,2,2500,Card,Completed,5000
+181,ORD1181,2026-01-06,white rice and stew,Food,2,2000,Transfer,Cancelled,4000
+182,ORD1182,2025-03-28,doughnut,Pastry,3,5000,Transfer,Completed,15000
+183,ORD1183,2025-05-21,black forest cake,cake,4,two thousand,Transfer,Completed,
+184,ORD1184,2026-11-01,meaty rice,food,5,2600,Card,Completed,13000
+185,ORD1185,2026-07-01,fish,protein,4,5000,Card,Completed,20000
+186,ORD1186,2025-06-05,rock buns,pastry,1,1000,Cash,Completed,1000
+187,ORD1187,2024-03-05,turkey,Protein,4,4000,Card,Cancelled,16000
+188,ORD1188,2024-09-29,party jollof rice,food,5,2600,Cash,Cancelled,13000
+189,ORD1189,2026-05-18,barbecue chicken,protein,3,2000,Transfer,Completed,6000
+190,ORD1190,2026-05-08,fried rice,food,2,1000,Card,Completed,2000
+191,ORD1191,2024-03-31,yam and egg sauce,food,1,3250,Transfer,Cancelled,3250
+192,ORD1192,2025-10-18,queen’s bread,bread,2,two thousand,Transfer,Completed,
+193,ORD1193,2026-05-24,chocolate ice cream,Ice-cream,5,3900,Card,Completed,19500
+194,ORD1194,2026-02-09,jumbo roll,pastry,2,1500,Cash,Cancelled,3000
+195,ORD1195,2026-12-21, beef burger ,pastry,1,4500,Transfer,Completed,4500
+196,ORD1196,2025-07-03,meaty rice,,1,2000,Card,Cancelled,2000
+197,ORD1197,2025-03-09,Asun rice,food,5,2600,Cash,Cancelled,13000
+198,ORD1198,2026-02-18,chicken pie,pastry,3,5000,Transfer,Cancelled,15000
+199,ORD1199,2025-10-17,black forest cake,cake,2,500,Transfer,Cancelled,1000
+200,ORD1200,2024-11-08,chicken pie,pastry,2,3000,Card,Cancelled,6000
+201,ORD1201,2024-12-10,barbecue chicken,protein,6,750,Cash,Completed,4500
+202,ORD1202,2024-01-14,black forest cake,cake,three,two thousand,Transfer,Cancelled,
+203,ORD1203,2026-09-26, mint ice cream ,Ice-cream,1,3250,Card,Completed,3250
+204,ORD1204,2026-05-31,fish,protein,1,2600,Transfer,Cancelled,2600
+205,ORD1205,2025-07-01,scones,Pastry,4,2000,Cash,Completed,8000
+206,ORD1206,2026-04-10,party jollof rice,,1,1000,Card,Cancelled,1000
+207,ORD1207,2024-07-14,queen’s bread,bread,5,1300,Card,Completed,6500
+208,ORD1208,2025-10-06, ofada rice ,food,4,2500,Cash,Cancelled,10000
+209,ORD1209,2025-11-10,caramel ice cream,Ice-cream,1,two thousand,Card,Completed,
+210,ORD1210,2025-11-28,local jollof rice,food,three,5000,Card,Cancelled,
+211,ORD1211,2025-01-15,charcolite chicken,,2,800,Cash,Cancelled,1600
+212,ORD1212,2024-11-11,vanilla cake,cake,1,5000,Card,Completed,5000
+213,ORD1213,2024-06-27,beans,food,4,1000,Cash,Cancelled,4000
+214,ORD1214,2024-01-26,chin chin,,1,1200,Cash,Completed,1200
+215,ORD1215,2025-09-08,meat pie,Pastry,3,5000,Card,Cancelled,15000
+216,ORD1216,2026-10-12,yam and egg sauce,Food,three,3000,Card,Cancelled,
+217,ORD1217,2025-11-16,crunchy chicken,protein,2,2600,Cash,Cancelled,5200
+218,ORD1218,2025-08-19,sausage roll,pastry,2,2500,Card,Cancelled,5000
+219,ORD1219,2025-02-13,macaroni,food,1,5000,Cash,Cancelled,5000
+220,ORD1220,2024-05-21,chicken pie,pastry,4,2500,Transfer,Completed,10000
+221,ORD1221,2026-05-16,vanilla cake,Cake,5,5200,Card,Completed,26000
+222,ORD1222,2025-05-23,spaghetti,food,1,4000,Card,Cancelled,4000
+223,ORD1223,2024-01-22, spaghetti ,food,1,3200,Transfer,Completed,3200
+224,ORD1224,2024-02-20,scones,pastry,1,1500,Card,Cancelled,1500
+225,ORD1225,2026-12-03,vegetable soup,food,6,two thousand,Transfer,Completed,
+226,ORD1226,2025-12-03,jollof rice,food,3,2250,Card,Cancelled,6750
+227,ORD1227,2026-04-09,yamarita,Food,two,5000,Card,Completed,
+228,ORD1228,2025-03-15,vanilla cake,cake,1,1950,Cash,Cancelled,1950
+229,ORD1229,2025-06-21,macaroni,food,3,5200,Card,Cancelled,15600
+230,ORD1230,2024-12-19,barbecue chicken,protein,1,4500,Card,Completed,4500
+231,ORD1231,2026-02-03,ofada rice,food,2,4000,Transfer,Completed,8000
+232,ORD1232,2024-12-07,fruit bread,Bread,5,3900,Card,Completed,19500
+233,ORD1233,2026-02-25,egusi soup,food,4,5000,Cash,Completed,20000
+234,ORD1234,2025-03-27,black forest cake,cake,2,5000,Cash,Completed,10000
+235,ORD1235,2026-01-21,meat pie,pastry,3,3200,Transfer,Completed,9600
+236,ORD1236,2024-03-07,jumbo roll,pastry,4,1000,Cash,Completed,4000
+237,ORD1237,2025-12-19,fruit cake,cake,3,3000,Transfer,Cancelled,9000
+238,ORD1238,2025-07-29,buka single,Protein,3,2500,Transfer,Completed,7500
+239,ORD1239,2026-04-22,beans,food,2,1500,Transfer,Cancelled,3000
+240,ORD1240,2026-03-15,yam and egg sauce,food,5,1300,Cash,Cancelled,6500
+241,ORD1241,2025-07-23,fish,protein,4,500,Transfer,Completed,2000
+242,ORD1242,2026-07-27,red velvet cake,cake,4,4000,Card,Cancelled,16000
+243,ORD1243,2025-08-03,sausage roll,pastry,5,two thousand,Transfer,Cancelled,
+244,ORD1244,2024-09-11,jollof rice,Food,4,1500,Card,Completed,6000
+245,ORD1245,2024-07-10,meat pie,pastry,three,2000,Cash,Completed,
+246,ORD1246,2025-03-13,Asun rice,Food,three,1000,Card,Completed,
+247,ORD1247,2024-05-25,turkey,Protein,1,3250,Cash,Completed,3250
+248,ORD1248,2026-12-22,local jollof rice,food,4,2250,Transfer,Cancelled,9000
+249,ORD1249,2024-06-26,vegetable soup,Food,4,4000,Cash,Completed,16000
+250,ORD1250,2024-06-21,meat pie,pastry,3,500,Transfer,Cancelled,1500
+251,ORD1251,2026-11-26,vegetable soup,Food,1,2000,Cash,Completed,2000
+252,ORD1252,2024-05-25,beef,protein,3,5200,Transfer,Completed,15600
+253,ORD1253,2026-08-22,black forest cake,,two,650,Card,Cancelled,
+254,ORD1254,2026-10-23,chocolate ice cream,Ice-cream,2,two thousand,Cash,Completed,
+255,ORD1255,2025-10-31,buka single,protein,1,4000,Cash,Completed,4000
+256,ORD1256,2024-06-25,yam and egg sauce,Food,1,1500,Transfer,Completed,1500
+257,ORD1257,2024-01-24,chocolate cake,cake,2,1200,Card,Completed,2400
+258,ORD1258,2025-11-17,jollof rice,,1,two thousand,Transfer,Completed,
+259,ORD1259,2024-11-18,doughnut,Pastry,1,two thousand,Cash,Completed,
+260,ORD1260,2026-08-24,fried rice,food,1,4000,Cash,Cancelled,4000
+261,ORD1261,2025-10-17,red velvet cake,Cake,1,500,Cash,Cancelled,500
+262,ORD1262,2025-09-28,chicken pie,,2,3250,Cash,Cancelled,6500
+263,ORD1263,2026-10-07,doughnut,pastry,2,two thousand,Transfer,Cancelled,
+264,ORD1264,2024-01-20,chocolate ice cream,Ice-cream,3,2600,Cash,Completed,7800
+265,ORD1265,2025-07-27, vanilla cake ,cake,5,3900,Transfer,Completed,19500
+266,ORD1266,2024-07-14,sliced bread,bread,1,1950,Card,Cancelled,1950
+267,ORD1267,2025-10-30,rock buns,,2,1000,Cash,Cancelled,2000
+268,ORD1268,2025-10-05,barbecue chicken,protein,2,6500,Cash,Completed,13000
+269,ORD1269,2025-09-15,moi moi,,3,2000,Card,Completed,6000
+270,ORD1270,2025-09-04,caramel ice cream,,4,2000,Cash,Completed,8000
+271,ORD1271,2024-01-25, macaroni ,food,1,2400,Transfer,Completed,2400
+272,ORD1272,2025-06-14,sliced bread,Bread,2,6500,Cash,Cancelled,13000
+273,ORD1273,2024-03-28,macaroni,Food,4,4000,Card,Cancelled,16000
+274,ORD1274,2025-12-25,ofada rice,Food,two,3750,Transfer,Cancelled,
+275,ORD1275,2024-06-28,meaty rice,Food,2,500,Transfer,Cancelled,1000
+276,ORD1276,2026-09-19,turkey,protein,3,3900,Cash,Cancelled,11700
+277,ORD1277,2026-08-24,meaty rice,food,2,2000,Transfer,Completed,4000
+278,ORD1278,2025-03-25,black forest cake,cake,2,3000,Transfer,Cancelled,6000
+279,ORD1279,2024-02-27,sliced bread,bread,2,2000,Card,Cancelled,4000
+280,ORD1280,2026-10-01, ofada rice ,Food,1,500,Transfer,Completed,500
+281,ORD1281,2025-11-28,beans,food,two,1500,Transfer,Cancelled,
+282,ORD1282,2026-02-04,local jollof rice,food,3,1500,Transfer,Cancelled,4500
+283,ORD1283,2026-09-24,chocolate ice cream,Ice-cream,3,1500,Transfer,Cancelled,4500
+284,ORD1284,2024-12-29,beans,food,5,650,Card,Completed,3250
+285,ORD1285,2024-08-01,chocolate ice cream,Ice-cream,2,3000,Cash,Cancelled,6000
+286,ORD1286,2024-01-24,crunchy chicken,,2,two thousand,Card,Cancelled,
+287,ORD1287,2026-04-27,moi moi,food,1,2000,Cash,Completed,2000
+288,ORD1288,2024-02-11,chicken pie,,2,1950,Transfer,Completed,3900
+289,ORD1289,2026-09-15,fantasy roll,pastry,4,1000,Cash,Cancelled,4000
+290,ORD1290,2025-06-27,chocolate cake,,4,5000,Card,Completed,20000
+291,ORD1291,2024-06-28,charcolite chicken,protein,2,2000,Card,Completed,4000
+292,ORD1292,2024-08-24,turkey,protein,3,5200,Card,Cancelled,15600
+293,ORD1293,2026-07-01, ofada rice ,food,3,1500,Transfer,Completed,4500
+294,ORD1294,2025-12-05,party jollof rice,food,3,6000,Card,Cancelled,18000
+295,ORD1295,2025-04-27,queen’s bread,Bread,1,1950,Card,Completed,1950
+296,ORD1296,2025-03-09,moi moi,Food,5,1950,Card,Cancelled,9750
+297,ORD1297,2024-05-17, red velvet cake ,cake,3,500,Transfer,Cancelled,1500
+298,ORD1298,2026-04-28, macaroni ,food,1,1000,Transfer,Cancelled,1000
+299,ORD1299,2025-06-24,beef burger,pastry,1,4000,Transfer,Cancelled,4000
+300,ORD1300,2026-03-21,fried rice,food,5,two thousand,Card,Cancelled,
+301,ORD1301,2026-10-03,meat pie,pastry,2,6500,Card,Cancelled,13000
+302,ORD1302,2026-05-03,red velvet cake,Cake,5,3900,Transfer,Completed,19500
+303,ORD1303,2025-09-29,local jollof rice,food,1,2000,Cash,Completed,2000
+304,ORD1304,2024-04-13,barbecue chicken,protein,5,1300,Cash,Cancelled,6500
+305,ORD1305,2026-07-02,beef,protein,3,2500,Transfer,Completed,7500
+306,ORD1306,2024-02-26,chicken pie,Pastry,2,2000,Card,Cancelled,4000
+307,ORD1307,2024-02-11,fish,protein,5,1950,Cash,Completed,9750
+308,ORD1308,2025-09-17,white rice and stew,food,4,5000,Card,Cancelled,20000
+309,ORD1309,2026-12-02,caramel ice cream,Ice-cream,4,3750,Cash,Cancelled,15000
+310,ORD1310,2025-11-19,local jollof rice,food,3,2500,Transfer,Completed,7500
+311,ORD1311,2026-04-07,meaty rice,food,4,2500,Card,Cancelled,10000
+312,ORD1312,2024-03-13,fruit cake,cake,3,2000,Transfer,Cancelled,6000
+313,ORD1313,2026-01-04,mint ice cream,Ice-cream,2,6500,Card,Completed,13000
+314,ORD1314,2025-11-18,caramel ice cream,Ice-cream,3,3000,Transfer,Cancelled,9000
+315,ORD1315,2024-08-29,barbecue chicken,protein,1,2000,Transfer,Cancelled,2000
+316,ORD1316,2025-09-03,kpomo,protein,2,5000,Transfer,Completed,10000
+317,ORD1317,2026-09-25,party jollof rice,food,three,2000,Cash,Completed,
+318,ORD1318,2024-06-29, beef ,protein,5,two thousand,Transfer,Completed,
+319,ORD1319,2026-02-03,red velvet cake,cake,two,2000,Card,Cancelled,
+320,ORD1320,2024-07-29,beans,food,1,2500,Transfer,Cancelled,2500
+321,ORD1321,2024-10-01,charcolite chicken,protein,2,two thousand,Cash,Completed,
+322,ORD1322,2024-02-14,vegetable soup,Food,1,2500,Transfer,Completed,2500
+323,ORD1323,2024-04-08,tube bread,,1,4000,Card,Cancelled,4000
+324,ORD1324,2024-11-09,chocolate cake,,5,3250,Transfer,Completed,16250
+325,ORD1325,2024-08-02,beef burger,pastry,1,2000,Transfer,Completed,2000
+326,ORD1326,2026-04-19,scones,Pastry,2,6500,Cash,Completed,13000
+327,ORD1327,2024-07-01,mint ice cream,Ice-cream,2,1000,Cash,Cancelled,2000
+328,ORD1328,2025-04-18,strawberry ice cream,Ice-cream,1,1500,Card,Cancelled,1500
+329,ORD1329,2025-10-02,caramel ice cream,Ice-cream,two,1500,Card,Cancelled,
+330,ORD1330,2024-07-09,red velvet cake,cake,4,2500,Transfer,Cancelled,10000
+331,ORD1331,2024-12-07, beef burger ,,2,6500,Transfer,Cancelled,13000
+332,ORD1332,2026-02-16,ofada rice,food,2,5000,Card,Cancelled,10000
+333,ORD1333,2024-05-09,fried rice,food,2,3000,Transfer,Completed,6000
+334,ORD1334,2025-05-24,charcolite chicken,protein,2,two thousand,Cash,Cancelled,
+335,ORD1335,2024-12-04, beef ,protein,two,6000,Cash,Completed,
+336,ORD1336,2026-06-28,barbecue chicken,protein,5,6500,Cash,Completed,32500
+337,ORD1337,2026-04-24, rock buns ,pastry,3,2000,Card,Cancelled,6000
+338,ORD1338,2024-04-21,doughnut,pastry,5,3900,Cash,Completed,19500
+339,ORD1339,2025-03-30, black forest cake ,cake,3,3900,Cash,Completed,11700
+340,ORD1340,2024-10-14,beef,protein,3,2000,Card,Completed,6000
+341,ORD1341,2025-01-25,barbecue chicken,Protein,1,6500,Transfer,Completed,6500
+342,ORD1342,2024-01-09,beef,Protein,3,1200,Cash,Completed,3600
+343,ORD1343,2026-03-04,spaghetti,food,4,2000,Card,Cancelled,8000
+344,ORD1344,2024-09-30, crunchy chicken ,protein,3,3000,Transfer,Completed,9000
+345,ORD1345,2025-03-05,egusi soup,food,2,1500,Transfer,Cancelled,3000
+346,ORD1346,2024-08-24,vanilla cake,cake,5,3250,Card,Completed,16250
+347,ORD1347,2024-08-06, kpomo ,Protein,2,1500,Transfer,Cancelled,3000
+348,ORD1348,2024-05-07,ukwa,food,1,5000,Transfer,Completed,5000
+349,ORD1349,2026-03-07,fruit cake,cake,3,650,Card,Cancelled,1950
+350,ORD1350,2025-10-02,caramel ice cream,Ice-cream,2,5000,Transfer,Cancelled,10000
+351,ORD1351,2025-02-06,black forest cake,cake,2,1000,Cash,Completed,2000
+352,ORD1352,2024-03-24,chin chin,pastry,three,two thousand,Card,Completed,
+353,ORD1353,2025-09-08,chocolate ice cream,Ice-cream,3,1500,Transfer,Completed,4500
+354,ORD1354,2026-04-06, beef burger ,pastry,3,2500,Transfer,Cancelled,7500
+355,ORD1355,2024-01-19, fruit bread ,bread,1,2400,Cash,Cancelled,2400
+356,ORD1356,2025-08-02, white rice and stew ,food,5,3250,Cash,Cancelled,16250
+357,ORD1357,2024-06-17,fish,Protein,1,2000,Cash,Cancelled,2000
+358,ORD1358,2025-02-25,spaghetti,food,4,1000,Cash,Completed,4000
+359,ORD1359,2025-11-10, barbecue chicken ,Protein,3,2000,Card,Cancelled,6000
+360,ORD1360,2026-04-08,crunchy chicken,Protein,1,1000,Transfer,Completed,1000
+361,ORD1361,2024-05-28,chocolate cake,cake,3,2500,Card,Cancelled,7500
+362,ORD1362,2024-03-04,rock buns,pastry,4,2500,Cash,Cancelled,10000
+363,ORD1363,2026-02-03,caramel ice cream,Ice-cream,2,500,Card,Completed,1000
+364,ORD1364,2025-03-06,jumbo roll,pastry,4,1500,Cash,Cancelled,6000
+365,ORD1365,2024-08-22,egusi soup,food,4,1000,Cash,Cancelled,4000
+366,ORD1366,2025-02-08,spaghetti,food,2,2600,Transfer,Completed,5200
+367,ORD1367,2025-10-12,egusi soup,food,2,3900,Card,Completed,7800
+368,ORD1368,2025-10-03,Asun rice,food,4,3000,Transfer,Cancelled,12000
+369,ORD1369,2026-08-05,turkey,protein,1,1000,Cash,Completed,1000
+370,ORD1370,2024-06-05,white rice and stew,food,1,4000,Cash,Completed,4000
+371,ORD1371,2025-06-17,fruit bread,bread,2,2000,Transfer,Cancelled,4000
+372,ORD1372,2026-08-09,beans,Food,1,1950,Cash,Cancelled,1950
+373,ORD1373,2025-01-01,moi moi,food,1,4000,Cash,Completed,4000
+374,ORD1374,2026-09-25,black forest cake,cake,2,3000,Card,Completed,6000
+375,ORD1375,2025-10-25, fried rice ,food,3,3250,Transfer,Completed,9750
+376,ORD1376,2026-02-14,chin chin,pastry,3,2600,Card,Cancelled,7800
+377,ORD1377,2026-09-14,beef,Protein,4,1000,Card,Completed,4000
+378,ORD1378,2025-01-17,ukwa,food,1,2400,Card,Cancelled,2400
+379,ORD1379,2025-03-07,turkey,protein,two,1500,Cash,Completed,
+380,ORD1380,2024-12-06,meaty rice,Food,1,3750,Cash,Cancelled,3750
+381,ORD1381,2026-08-23,tube bread,Bread,2,1950,Transfer,Cancelled,3900
+382,ORD1382,2025-12-02,moi moi,,6,two thousand,Transfer,Cancelled,
+383,ORD1383,2024-07-16,ukwa,food,1,1500,Transfer,Completed,1500
+384,ORD1384,2026-06-02,caramel ice cream,,4,5000,Card,Cancelled,20000
+385,ORD1385,2024-07-19,sliced bread,bread,1,4000,Cash,Completed,4000
+386,ORD1386,2026-12-06, queen’s bread ,Bread,3,1300,Transfer,Cancelled,3900
+387,ORD1387,2026-05-17,white rice and stew,food,5,5200,Transfer,Cancelled,26000
+388,ORD1388,2026-01-28,ofada rice,food,2,3200,Transfer,Completed,6400
+389,ORD1389,2025-04-15,fruit cake,cake,2,3000,Transfer,Completed,6000
+390,ORD1390,2026-03-07,moi moi,,2,5200,Card,Completed,10400
+391,ORD1391,2024-06-12,doughnut,pastry,4,2500,Transfer,Completed,10000
+392,ORD1392,2026-10-09,ofada rice,food,3,2000,Transfer,Completed,6000
+393,ORD1393,2025-05-04,doughnut,,3,3900,Card,Completed,11700
+394,ORD1394,2024-02-01,kpomo,,3,3000,Card,Completed,9000
+395,ORD1395,2025-02-02,tube bread,,2,1300,Transfer,Cancelled,2600
+396,ORD1396,2024-08-27,fantasy roll,pastry,3,4000,Cash,Cancelled,12000
+397,ORD1397,2026-08-01,barbecue chicken,protein,two,2600,Card,Cancelled,
+398,ORD1398,2024-01-20,kpomo,protein,5,two thousand,Cash,Cancelled,
+399,ORD1399,2025-12-25,sausage roll,pastry,3,3000,Cash,Cancelled,9000
+400,ORD1400,2025-04-14,vegetable soup,food,2,1000,Transfer,Cancelled,2000
+401,ORD1401,2024-01-14,vanilla ice cream,,5,3900,Transfer,Cancelled,19500
+402,ORD1402,2025-01-09,beef,protein,1,two thousand,Card,Cancelled,
+403,ORD1403,2024-03-07,buka single,protein,2,1000,Card,Cancelled,2000
+404,ORD1404,2024-01-18, chocolate cake ,cake,2,2000,Card,Completed,4000
+405,ORD1405,2026-08-23,meat pie,pastry,5,3900,Card,Cancelled,19500
+406,ORD1406,2025-01-03,crunchy chicken,protein,1,1600,Card,Completed,1600
+407,ORD1407,2024-11-02,ukwa,Food,2,3900,Card,Cancelled,7800
+408,ORD1408,2024-04-07,fruit bread,,3,1300,Card,Cancelled,3900
+409,ORD1409,2026-01-07,doughnut,pastry,1,2400,Transfer,Completed,2400
+410,ORD1410,2024-12-23,queen’s bread,bread,6,7500,Card,Cancelled,45000
+411,ORD1411,2024-10-23,barbecue chicken,protein,4,4000,Cash,Completed,16000
+412,ORD1412,2025-12-04,moi moi,food,4,6000,Card,Cancelled,24000
+413,ORD1413,2026-12-02,fruit cake,cake,1,3000,Transfer,Completed,3000
+414,ORD1414,2024-12-07,vegetable soup,Food,5,650,Transfer,Completed,3250
+415,ORD1415,2025-06-21,spaghetti,Food,5,2600,Card,Completed,13000
+416,ORD1416,2026-12-14,beans,Food,4,7500,Transfer,Cancelled,30000
+417,ORD1417,2026-06-30, fruit bread ,bread,4,4000,Transfer,Cancelled,16000
+418,ORD1418,2026-09-13,scones,pastry,3,1950,Cash,Completed,5850
+419,ORD1419,2025-08-10,scones,Pastry,5,5200,Transfer,Completed,26000
+420,ORD1420,2026-02-04,Asun rice,food,2,4000,Cash,Cancelled,8000
+421,ORD1421,2026-05-14,party jollof rice,food,3,2500,Cash,Completed,7500
+422,ORD1422,2025-08-16, beans ,food,5,650,Transfer,Completed,3250
+423,ORD1423,2024-07-28,ofada rice,Food,1,two thousand,Cash,Cancelled,
+424,ORD1424,2025-09-30,beef burger,pastry,1,two thousand,Card,Completed,
+425,ORD1425,2026-08-20,buka single,protein,4,1000,Transfer,Completed,4000
+426,ORD1426,2026-06-26,chin chin,pastry,1,2000,Transfer,Cancelled,2000
+427,ORD1427,2024-11-20,sausage roll,Pastry,1,2500,Cash,Completed,2500
+428,ORD1428,2025-04-28,macaroni,food,3,4000,Cash,Completed,12000
+429,ORD1429,2026-08-31,sliced bread,Bread,2,1000,Card,Completed,2000
+430,ORD1430,2025-12-29,meaty rice,food,3,4500,Transfer,Cancelled,13500
+431,ORD1431,2025-01-30, crunchy chicken ,protein,2,4000,Transfer,Cancelled,8000
+432,ORD1432,2026-09-30,buka single,Protein,4,two thousand,Cash,Cancelled,
+433,ORD1433,2025-06-23,chicken pie,pastry,4,500,Card,Completed,2000
+434,ORD1434,2024-05-09,sausage roll,pastry,4,1500,Card,Cancelled,6000
+435,ORD1435,2025-10-21, strawberry ice cream ,,2,500,Card,Completed,1000
+436,ORD1436,2024-03-06,spaghetti,food,two,two thousand,Cash,Cancelled,
+437,ORD1437,2026-08-16,party jollof rice,Food,5,650,Card,Completed,3250
+438,ORD1438,2024-05-24,red velvet cake,Cake,1,2000,Cash,Completed,2000
+439,ORD1439,2025-05-24,kpomo,protein,5,3900,Transfer,Cancelled,19500
+440,ORD1440,2024-12-07,spaghetti,food,2,6500,Card,Cancelled,13000
+441,ORD1441,2026-04-24,doughnut,pastry,2,2000,Transfer,Cancelled,4000
+442,ORD1442,2026-07-15,doughnut,pastry,3,1500,Card,Completed,4500
+443,ORD1443,2025-03-30,jumbo roll,pastry,3,1950,Card,Cancelled,5850
+444,ORD1444,2024-10-10,ukwa,food,3,1000,Transfer,Completed,3000
+445,ORD1445,2024-06-07,red velvet cake,cake,1,two thousand,Transfer,Cancelled,
+446,ORD1446,2024-04-24,party jollof rice,food,4,1000,Cash,Completed,4000
+447,ORD1447,2026-02-22, chocolate ice cream ,Ice-cream,2,2600,Transfer,Cancelled,5200
+448,ORD1448,2026-10-30, crunchy chicken ,protein,2,1000,Transfer,Completed,2000
+449,ORD1449,2026-03-28,fruit bread,bread,2,6500,Card,Cancelled,13000
+450,ORD1450,2025-02-05,strawberry ice cream,Ice-cream,three,3000,Transfer,Completed,
+451,ORD1451,2026-04-27,macaroni,food,1,1500,Transfer,Cancelled,1500
+452,ORD1452,2024-10-25,vanilla ice cream,Ice-cream,3,1000,Cash,Completed,3000
+453,ORD1453,2024-10-29,vanilla ice cream,,1,two thousand,Cash,Completed,
+454,ORD1454,2026-12-07,vegetable soup,food,3,750,Transfer,Completed,2250
+455,ORD1455,2024-12-14, white rice and stew ,food,two,1300,Card,Cancelled,
+456,ORD1456,2024-02-09,spaghetti,food,4,1000,Card,Completed,4000
+457,ORD1457,2025-02-11,ofada rice,food,three,3000,Transfer,Completed,
+458,ORD1458,2025-12-11,jollof rice,food,4,3750,Cash,Cancelled,15000
+459,ORD1459,2024-11-06,yamarita,food,4,2000,Transfer,Completed,8000
+460,ORD1460,2025-10-01,charcolite chicken,protein,2,2000,Card,Completed,4000
+461,ORD1461,2024-10-24,charcolite chicken,protein,1,1000,Cash,Completed,1000
+462,ORD1462,2025-10-14,black forest cake,cake,4,2500,Cash,Completed,10000
+463,ORD1463,2025-01-13, beans ,food,1,1600,Card,Completed,1600
+464,ORD1464,2026-09-03, chocolate cake ,cake,3,4000,Cash,Completed,12000
+465,ORD1465,2025-04-08, egusi soup ,,3,2000,Cash,Completed,6000
+466,ORD1466,2024-12-28,local jollof rice,food,5,6500,Card,Cancelled,32500
+467,ORD1467,2026-02-18,fried rice,food,1,5000,Cash,Completed,5000
+468,ORD1468,2026-03-21,kpomo,Protein,1,6500,Card,Cancelled,6500
+469,ORD1469,2024-12-06,barbecue chicken,,3,7500,Transfer,Completed,22500
+470,ORD1470,2024-10-04,ofada rice,,4,2000,Cash,Cancelled,8000
+471,ORD1471,2024-12-01,sausage roll,Pastry,5,1300,Card,Completed,6500
+472,ORD1472,2026-02-18, chin chin ,Pastry,2,1500,Transfer,Completed,3000
+473,ORD1473,2025-09-22,beef burger,pastry,2,1500,Cash,Cancelled,3000
+474,ORD1474,2026-07-28,Asun rice,food,4,5000,Card,Completed,20000
+475,ORD1475,2024-01-14,tube bread,bread,two,650,Cash,Completed,
+476,ORD1476,2025-09-03,fried rice,Food,2,2500,Transfer,Completed,5000
+477,ORD1477,2026-01-07,barbecue chicken,Protein,2,800,Transfer,Completed,1600
+478,ORD1478,2026-08-22, chicken pie ,pastry,5,2600,Cash,Completed,13000
+479,ORD1479,2025-08-11,turkey,protein,3,5000,Transfer,Cancelled,15000
+480,ORD1480,2025-01-03,beef,protein,two,4000,Cash,Completed,
+481,ORD1481,2026-04-29,vanilla ice cream,Ice-cream,two,2500,Cash,Cancelled,
+482,ORD1482,2026-11-03,jumbo roll,pastry,3,500,Cash,Cancelled,1500
+483,ORD1483,2026-09-08,fantasy roll,pastry,4,5000,Transfer,Cancelled,20000
+484,ORD1484,2026-04-27,barbecue chicken,Protein,3,500,Transfer,Cancelled,1500
+485,ORD1485,2024-05-15,scones,,4,1500,Card,Completed,6000
+486,ORD1486,2024-08-27,tube bread,bread,3,2500,Card,Completed,7500
+487,ORD1487,2026-07-14,doughnut,pastry,2,500,Cash,Cancelled,1000
+488,ORD1488,2024-02-21,fish,protein,3,2500,Cash,Completed,7500
+489,ORD1489,2024-09-28,kpomo,Protein,two,1300,Cash,Completed,
+490,ORD1490,2025-10-01, kpomo ,protein,2,2000,Transfer,Cancelled,4000
+491,ORD1491,2024-08-28,crunchy chicken,Protein,1,3000,Card,Completed,3000
+492,ORD1492,2025-08-03,vanilla cake,Cake,3,650,Card,Completed,1950
+493,ORD1493,2026-02-24, spaghetti ,food,4,2500,Cash,Completed,10000
+494,ORD1494,2026-08-11,black forest cake,Cake,4,2500,Transfer,Cancelled,10000
+495,ORD1495,2025-04-19,turkey,Protein,3,5200,Transfer,Cancelled,15600
+496,ORD1496,2026-07-17,sausage roll,Pastry,4,1500,Card,Completed,6000
+497,ORD1497,2024-07-29,fish,protein,1,5000,Card,Completed,5000
+498,ORD1498,2025-05-14,vanilla ice cream,Ice-cream,3,4000,Card,Cancelled,12000
+499,ORD1499,2025-04-28,buka single,protein,4,5000,Cash,Cancelled,20000
+500,ORD1500,2025-09-22,ofada rice,Food,4,500,Cash,Completed,2000
